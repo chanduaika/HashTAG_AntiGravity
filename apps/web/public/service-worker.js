@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hashtag-static-v16';
+const CACHE_NAME = 'hashtag-static-v21';
 const APP_SHELL = [
   '/',
   '/index.html',

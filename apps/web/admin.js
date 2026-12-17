@@ -120,7 +120,7 @@ async function handleDashboardClick(event) {
   if(recordLink){
     activeView=recordLink.dataset.adminOpenRecord;
     $$('.admin-nav-item').forEach(item=>item.classList.toggle('is-active',item.dataset.adminView===activeView));
-    await loadView(activeView,recordLink.dataset.recordId);
+    await loadView(activeView,recordLink.dataset.recordId,{clearNotice:true});
     const content=$('#admin-view-content'),selectors={orders:['[data-order-id]','orderId'],service:['[data-repair-id]','repairId'],support:['[data-support-case-id]','supportCaseId']},[selector,key]=selectors[activeView]||[];
     const target=selector?[...content.querySelectorAll(selector)].find(node=>node.dataset[key]===recordLink.dataset.recordId):null;
     if(target){if(target instanceof HTMLDetailsElement)target.open=true;target.scrollIntoView({behavior:'smooth',block:'center'});}
@@ -131,7 +131,7 @@ async function handleDashboardClick(event) {
   if (nav) {
     activeView = nav.dataset.adminView;
     $$('.admin-nav-item').forEach(item => item.classList.toggle('is-active', item === nav));
-    await loadView(activeView);
+    await loadView(activeView,null,{clearNotice:true});
     return;
   }
   const decision = event.target.closest('[data-review-application]');
@@ -155,6 +155,7 @@ async function handleDashboardClick(event) {
     if (error) { notice(`Could not update technician: ${error.message}`,true); toggle.disabled=false; return; }
     notice(`Technician ${next?'reactivated':'suspended'}.`);
     await loadView(activeView);
+    return;
   }
   const coverageToggle=event.target.closest('[data-toggle-pin]');
   if(coverageToggle){
@@ -179,6 +180,7 @@ async function handleDashboardClick(event) {
     if(error){notice(`Could not ${restore?'restore':'archive'} order: ${error.message}`,true);archiveOrder.disabled=false;return;}
     notice(restore?'Order restored.':'Order archived. Its timeline and financial history are retained.');
     await loadView('orders');
+    return;
   }
   const archiveProduct=event.target.closest('[data-archive-product]');
   if(archiveProduct){
@@ -220,10 +222,10 @@ async function handleDashboardClick(event) {
   }
 }
 
-async function loadView(view, focusId=null) {
+async function loadView(view, focusId=null, { clearNotice = false } = {}) {
   const content=$('#admin-view-content');
   if (!content) return;
-  notice('');
+  if (clearNotice) notice('');
   content.innerHTML='<div class="empty-state">Loading…</div>';
   try {
     if (view==='overview') return await withReadDeadline(renderOverview(content),'Admin overview');
@@ -590,6 +592,10 @@ async function renderCoverage(content) {
   const rows=data||[];
   content.innerHTML=`<div class="admin-page-heading"><div><p class="eyebrow">FULFILMENT SETTINGS</p><h2>Delivery PIN <em>coverage.</em></h2><p class="summary-note">Only PIN codes entered here as active will pass the checker. This confirms area coverage only; staff still confirm stock, charge and final quote. Add only areas HASHTAG can actually serve.</p></div><button class="button button-outline" data-refresh-admin>Refresh</button></div><form id="coverage-pin-form" class="admin-panel"><h3>Add a serviceable PIN</h3><div class="field-row"><label>6-digit PIN<input name="postal_code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required></label><label>City<select name="city" required><option value="Hyderabad">Hyderabad</option><option value="Visakhapatnam">Visakhapatnam</option></select></label><label>State<select name="state" required><option value="Telangana">Telangana</option><option value="Andhra Pradesh">Andhra Pradesh</option></select></label><label>Minimum delivery days<input name="estimated_days_min" type="number" min="1" max="90"></label><label>Maximum delivery days<input name="estimated_days_max" type="number" min="1" max="90"></label></div><label>Internal note<input name="internal_note" maxlength="500" placeholder="Optional operations note"></label><button class="button button-primary" type="submit">Save coverage PIN</button><p class="form-message" role="status"></p></form><section class="admin-panel"><h3>Configured areas · ${rows.length}</h3>${rows.length?`<div class="table-scroll"><table class="admin-table"><thead><tr><th>PIN</th><th>City</th><th>Customer checker</th><th>Target</th><th>Note</th><th></th></tr></thead><tbody>${rows.map(row=>`<tr><td>${esc(row.postal_code)}</td><td>${esc(row.city)}, ${esc(row.state)}</td><td><span class="status-pill">${row.delivery_enabled?'Serviceable':'Disabled'}</span></td><td>${row.estimated_days_min?`${row.estimated_days_min}–${row.estimated_days_max||row.estimated_days_min} days`:'To be confirmed'}</td><td>${esc(row.internal_note||'—')}</td><td><button class="button button-outline admin-small-button" type="button" data-toggle-pin="${esc(row.postal_code)}" data-enabled="${row.delivery_enabled}">${row.delivery_enabled?'Disable':'Enable'}</button> <button class="button button-outline admin-small-button" type="button" data-delete-pin="${esc(row.postal_code)}">Remove</button></td></tr>`).join('')}</tbody></table></div>`:'<div class="empty-state">No PIN codes have been verified yet. Until you add coverage, checkout tells customers HASHTAG must confirm manually.</div>'}</section>`;
   $('[data-refresh-admin]').addEventListener('click',()=>loadView('coverage'));
+  $('#coverage-pin-form [name="city"]')?.addEventListener('change',event=>{
+    const stateSelect=$('#coverage-pin-form [name="state"]');
+    if(stateSelect)stateSelect.value=event.currentTarget.value==='Hyderabad'?'Telangana':'Andhra Pradesh';
+  });
   $('#coverage-pin-form')?.addEventListener('submit',async event=>{
     event.preventDefault();const form=event.currentTarget;if(!form.reportValidity())return;const d=new FormData(form),button=form.querySelector('[type=submit]'),message=form.querySelector('.form-message');if((d.get('city')==='Hyderabad'&&d.get('state')!=='Telangana')||(d.get('city')==='Visakhapatnam'&&d.get('state')!=='Andhra Pradesh')){message.textContent='Choose the matching state for this city.';return;}button.disabled=true;button.textContent='Saving…';
     const {error:saveError}=await supabase.from('delivery_pin_coverage').upsert({postal_code:String(d.get('postal_code')).trim(),city:String(d.get('city')),state:String(d.get('state')),delivery_enabled:true,estimated_days_min:d.get('estimated_days_min')?Number(d.get('estimated_days_min')):null,estimated_days_max:d.get('estimated_days_max')?Number(d.get('estimated_days_max')):null,internal_note:String(d.get('internal_note')||'').trim(),updated_by:owner.id},{onConflict:'postal_code'});

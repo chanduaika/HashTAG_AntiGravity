@@ -48,8 +48,9 @@ export function initTechnicianTools({root,profile,user}){
       return;
     }
     const [av,inv,ratings,payments,adjustments,settlements]=results;
+    host.querySelectorAll('.tech-tools-warning').forEach(node=>node.remove());
     const failures=[['Availability',av.error],['Inventory',inv.error],['Ratings',ratings.error],['Payments',payments.error],['Commission adjustments',adjustments.error],['Payout history',settlements.error]].filter(([,error])=>error);
-    if(failures.length)host.insertAdjacentHTML('afterbegin',`<div class="notice">Some tools could not load: ${failures.map(([name,error])=>`${esc(name)} — ${esc(error.message)}`).join(' · ')} <button class="button button-outline" type="button" data-retry-tech-tools>Retry tools</button></div>`);
+    if(failures.length)host.insertAdjacentHTML('afterbegin',`<div class="notice tech-tools-warning">Some tools could not load: ${failures.map(([name,error])=>`${esc(name)} — ${esc(error.message)}`).join(' · ')} <button class="button button-outline" type="button" data-retry-tech-tools>Retry tools</button></div>`);
     const byDay=new Map((av.data||[]).map(x=>[x.weekday,x]));
     if(av.error)$('#tech-availability').innerHTML=`<p class="admin-notice is-error">Could not load availability: ${esc(av.error.message)}</p>`;
     else $('#tech-availability').innerHTML=`<form id="availability-form"><div class="availability-grid">${days.map((d,i)=>{const item=byDay.get(i);return `<div class="availability-row"><label><input type="checkbox" name="day_${i}" ${item?.is_available?'checked':''}> ${d}</label><input aria-label="${d} start" name="start_${i}" type="time" value="${esc((item?.starts_at||'09:00').slice(0,5))}"><span>to</span><input aria-label="${d} end" name="end_${i}" type="time" value="${esc((item?.ends_at||'18:00').slice(0,5))}"></div>`;}).join('')}</div><button class="button button-primary" type="submit">Save availability</button><p class="form-message" role="status"></p></form>`;
@@ -73,7 +74,7 @@ export function initTechnicianTools({root,profile,user}){
       }
       }catch(saveError){error={message:saveError?.message||'Could not reach HASHTAG. Check your connection and retry.'};}
       if(error){if(feedback)feedback.textContent=error.message;else window.alert(error.message);if(button)button.disabled=false;return;}
-      if(f.id==='availability-form'){if(feedback)feedback.textContent='Availability saved.';}
+      if(f.id==='availability-form'){if(feedback)feedback.textContent='Availability saved.';if(button)button.disabled=false;window.dispatchEvent(new CustomEvent('hashtag:availability-saved'));}
       else await load(assigned);
     });});
   };

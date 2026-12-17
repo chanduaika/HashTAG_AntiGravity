@@ -30,3 +30,26 @@ export async function withSessionRetry(supabase, request, label) {
     return firstResult;
   }
 }
+
+// Verify the authenticated user without falsely showing a signed-out state
+// when a signed-in device temporarily goes offline.
+export async function getAuthenticatedUser(supabase, label = 'Customer sign-in') {
+  const { data: sessionData } = await supabase.auth.getSession().catch(() => ({ data: { session: null } }));
+  const cachedUser = sessionData?.session?.user || null;
+  try {
+    const { data, error } = await withReadDeadline(supabase.auth.getUser(), label);
+    if (error) {
+      const status = error.status;
+      if (cachedUser && status !== 401 && status !== 403) {
+        throw new Error('You appear to be offline or unable to reach HASHTAG. Check your connection and retry.');
+      }
+      return { user: null, error };
+    }
+    return { user: data?.user || null, error: null };
+  } catch (err) {
+    if (cachedUser) {
+      throw new Error(err?.message || 'You appear to be offline or unable to reach HASHTAG. Check your connection and retry.');
+    }
+    throw err;
+  }
+}

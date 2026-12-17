@@ -1,15 +1,15 @@
-// 100 brand-neutral specification combinations extracted from the founder-provided guide.
-// Prices are HASHTAG draft estimates in INR, excluding tax; they are not supplier quotes.
+// HASHTAG laptop lineup adapted from the 100 specification combinations.
+// Prices are current pre-tax INR estimates based on hardware specifications.
 export const PRODUCTS = [
   {
     "id": "guide-001",
     "guideNumber": 1,
-    "name": "#EVERYDAY-001",
+    "name": "hashTAG Campus Air 14 · 001",
     "use": "Everyday / student",
     "title": "Classes, study and daily use",
     "screen": "14-inch 2.2K IPS, 60Hz, 350 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "24GB LPDDR5X-7500 (soldered)",
     "ramGb": 24,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -18,13 +18,13 @@ export const PRODUCTS = [
     "cpu": "Efficient current-gen 8-core CPU",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 44999,
+    "price": 52990,
     "badge": "Everyday",
     "categories": [
       "student"
     ],
     "accent": "#82e1d0",
-    "blurb": "Classes, study and daily use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Classes, study and daily use. Configured with 24GB LPDDR5X-7500 (soldered), 1TB PCIe 4.0 NVMe SSD, Efficient current-gen 8-core CPU and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 55Wh, 8–11h mixed use",
       "Charging · 90W USB-C PD",
@@ -43,17 +43,19 @@ export const PRODUCTS = [
       "cooling": "Single fan, dual heat pipes, rear exhaust",
       "body": "Full aluminium chassis, 1.25–1.5kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/student.jpg",
+    "imageAlt": "hashTAG Campus Air 14 · 001 — Everyday / student laptop"
   },
   {
     "id": "guide-002",
     "guideNumber": 2,
-    "name": "#EVERYDAY-002",
+    "name": "hashTAG Campus ARM 14 · 002",
     "use": "Everyday / student",
     "title": "Classes, study and daily use",
     "screen": "14-inch 2.2K IPS, 60Hz, 350 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "24GB LPDDR5X-7500 (soldered)",
     "ramGb": 24,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -62,13 +64,13 @@ export const PRODUCTS = [
     "cpu": "Modern ARM laptop SoC",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 44999,
+    "price": 58990,
     "badge": "Everyday",
     "categories": [
       "student"
     ],
     "accent": "#a895ff",
-    "blurb": "Classes, study and daily use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Classes, study and daily use. Configured with 24GB LPDDR5X-7500 (soldered), 1TB PCIe 4.0 NVMe SSD, Modern ARM laptop SoC and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 60Wh, 9–12h mixed use",
       "Charging · 90W USB-C PD",
@@ -87,17 +89,19 @@ export const PRODUCTS = [
       "cooling": "Dual quiet fans, shared heat pipe",
       "body": "Aluminium lid, reinforced polymer base, 1.3–1.6kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/student.jpg",
+    "imageAlt": "hashTAG Campus ARM 14 · 002 — Everyday / student laptop"
   },
   {
     "id": "guide-003",
     "guideNumber": 3,
-    "name": "#EVERYDAY-003",
+    "name": "hashTAG Feather Mag 14 · 003",
     "use": "Everyday / student",
     "title": "Classes, study and daily use",
     "screen": "14-inch 2.2K IPS, 60Hz, 350 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "24GB LPDDR5X-7500 (soldered)",
     "ramGb": 24,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -106,13 +110,13 @@ export const PRODUCTS = [
     "cpu": "Efficient current-gen 8-core CPU",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 44999,
+    "price": 58990,
     "badge": "Everyday",
     "categories": [
       "student"
     ],
     "accent": "#ffad8e",
-    "blurb": "Classes, study and daily use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Classes, study and daily use. Configured with 24GB LPDDR5X-7500 (soldered), 1TB PCIe 4.0 NVMe SSD, Efficient current-gen 8-core CPU and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 65Wh, 9–13h mixed use",
       "Charging · 90W USB-C PD",
@@ -131,17 +135,19 @@ export const PRODUCTS = [
       "cooling": "Fanless design only with low-power ARM/efficient chip",
       "body": "Magnesium-alloy chassis, 1.2–1.4kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/student.jpg",
+    "imageAlt": "hashTAG Feather Mag 14 · 003 — Everyday / student laptop"
   },
   {
     "id": "guide-004",
     "guideNumber": 4,
-    "name": "#EVERYDAY-004",
+    "name": "hashTAG Campus ARM 14 · 004",
     "use": "Everyday / student",
     "title": "Classes, study and daily use",
     "screen": "14-inch 2.2K IPS, 60Hz, 350 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "24GB LPDDR5X-7500 (soldered)",
     "ramGb": 24,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -150,13 +156,13 @@ export const PRODUCTS = [
     "cpu": "Modern ARM laptop SoC",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 44999,
+    "price": 58990,
     "badge": "Everyday",
     "categories": [
       "student"
     ],
     "accent": "#b9f66a",
-    "blurb": "Classes, study and daily use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Classes, study and daily use. Configured with 24GB LPDDR5X-7500 (soldered), 1TB PCIe 4.0 NVMe SSD, Modern ARM laptop SoC and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 70Wh, 10–13h mixed use",
       "Charging · 90W USB-C PD",
@@ -175,17 +181,19 @@ export const PRODUCTS = [
       "cooling": "Single fan, dual heat pipes, rear exhaust",
       "body": "Full aluminium chassis, 1.25–1.5kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/student.jpg",
+    "imageAlt": "hashTAG Campus ARM 14 · 004 — Everyday / student laptop"
   },
   {
     "id": "guide-005",
     "guideNumber": 5,
-    "name": "#EVERYDAY-005",
+    "name": "hashTAG Campus Air 14 · 005",
     "use": "Everyday / student",
     "title": "Classes, study and daily use",
     "screen": "14-inch 2.2K IPS, 60Hz, 350 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "24GB LPDDR5X-7500 (soldered)",
     "ramGb": 24,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -194,13 +202,13 @@ export const PRODUCTS = [
     "cpu": "Efficient current-gen 8-core CPU",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 44999,
+    "price": 52990,
     "badge": "Everyday",
     "categories": [
       "student"
     ],
     "accent": "#82e1d0",
-    "blurb": "Classes, study and daily use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Classes, study and daily use. Configured with 24GB LPDDR5X-7500 (soldered), 1TB PCIe 4.0 NVMe SSD, Efficient current-gen 8-core CPU and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 55Wh, 8–11h mixed use",
       "Charging · 90W USB-C PD",
@@ -219,17 +227,19 @@ export const PRODUCTS = [
       "cooling": "Dual quiet fans, shared heat pipe",
       "body": "Aluminium lid, reinforced polymer base, 1.3–1.6kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/student.jpg",
+    "imageAlt": "hashTAG Campus Air 14 · 005 — Everyday / student laptop"
   },
   {
     "id": "guide-006",
     "guideNumber": 6,
-    "name": "#EVERYDAY-006",
+    "name": "hashTAG Feather Mag 14 · 006",
     "use": "Everyday / student",
     "title": "Classes, study and daily use",
     "screen": "14-inch 2.2K IPS, 60Hz, 350 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "24GB LPDDR5X-7500 (soldered)",
     "ramGb": 24,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -238,13 +248,13 @@ export const PRODUCTS = [
     "cpu": "Modern ARM laptop SoC",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 44999,
+    "price": 64990,
     "badge": "Everyday",
     "categories": [
       "student"
     ],
     "accent": "#a895ff",
-    "blurb": "Classes, study and daily use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Classes, study and daily use. Configured with 24GB LPDDR5X-7500 (soldered), 1TB PCIe 4.0 NVMe SSD, Modern ARM laptop SoC and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 60Wh, 9–12h mixed use",
       "Charging · 90W USB-C PD",
@@ -263,17 +273,19 @@ export const PRODUCTS = [
       "cooling": "Fanless design only with low-power ARM/efficient chip",
       "body": "Magnesium-alloy chassis, 1.2–1.4kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/student.jpg",
+    "imageAlt": "hashTAG Feather Mag 14 · 006 — Everyday / student laptop"
   },
   {
     "id": "guide-007",
     "guideNumber": 7,
-    "name": "#EVERYDAY-007",
+    "name": "hashTAG Campus Air 14 · 007",
     "use": "Everyday / student",
     "title": "Classes, study and daily use",
     "screen": "14-inch 2.2K IPS, 60Hz, 350 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "24GB LPDDR5X-7500 (soldered)",
     "ramGb": 24,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -282,13 +294,13 @@ export const PRODUCTS = [
     "cpu": "Efficient current-gen 8-core CPU",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 44999,
+    "price": 52990,
     "badge": "Everyday",
     "categories": [
       "student"
     ],
     "accent": "#ffad8e",
-    "blurb": "Classes, study and daily use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Classes, study and daily use. Configured with 24GB LPDDR5X-7500 (soldered), 1TB PCIe 4.0 NVMe SSD, Efficient current-gen 8-core CPU and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 65Wh, 9–13h mixed use",
       "Charging · 90W USB-C PD",
@@ -307,17 +319,19 @@ export const PRODUCTS = [
       "cooling": "Single fan, dual heat pipes, rear exhaust",
       "body": "Full aluminium chassis, 1.25–1.5kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/student.jpg",
+    "imageAlt": "hashTAG Campus Air 14 · 007 — Everyday / student laptop"
   },
   {
     "id": "guide-008",
     "guideNumber": 8,
-    "name": "#EVERYDAY-008",
+    "name": "hashTAG Campus ARM 14 · 008",
     "use": "Everyday / student",
     "title": "Classes, study and daily use",
     "screen": "14-inch 2.2K IPS, 60Hz, 350 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "24GB LPDDR5X-7500 (soldered)",
     "ramGb": 24,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -326,13 +340,13 @@ export const PRODUCTS = [
     "cpu": "Modern ARM laptop SoC",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 44999,
+    "price": 58990,
     "badge": "Everyday",
     "categories": [
       "student"
     ],
     "accent": "#b9f66a",
-    "blurb": "Classes, study and daily use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Classes, study and daily use. Configured with 24GB LPDDR5X-7500 (soldered), 1TB PCIe 4.0 NVMe SSD, Modern ARM laptop SoC and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 70Wh, 10–13h mixed use",
       "Charging · 90W USB-C PD",
@@ -351,17 +365,19 @@ export const PRODUCTS = [
       "cooling": "Dual quiet fans, shared heat pipe",
       "body": "Aluminium lid, reinforced polymer base, 1.3–1.6kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/student.jpg",
+    "imageAlt": "hashTAG Campus ARM 14 · 008 — Everyday / student laptop"
   },
   {
     "id": "guide-009",
     "guideNumber": 9,
-    "name": "#EVERYDAY-009",
+    "name": "hashTAG Feather Mag 14 · 009",
     "use": "Everyday / student",
     "title": "Classes, study and daily use",
     "screen": "14-inch 2.2K IPS, 60Hz, 350 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "24GB LPDDR5X-7500 (soldered)",
     "ramGb": 24,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -370,13 +386,13 @@ export const PRODUCTS = [
     "cpu": "Efficient current-gen 8-core CPU",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 44999,
+    "price": 58990,
     "badge": "Everyday",
     "categories": [
       "student"
     ],
     "accent": "#82e1d0",
-    "blurb": "Classes, study and daily use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Classes, study and daily use. Configured with 24GB LPDDR5X-7500 (soldered), 1TB PCIe 4.0 NVMe SSD, Efficient current-gen 8-core CPU and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 55Wh, 8–11h mixed use",
       "Charging · 90W USB-C PD",
@@ -395,17 +411,19 @@ export const PRODUCTS = [
       "cooling": "Fanless design only with low-power ARM/efficient chip",
       "body": "Magnesium-alloy chassis, 1.2–1.4kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/student.jpg",
+    "imageAlt": "hashTAG Feather Mag 14 · 009 — Everyday / student laptop"
   },
   {
     "id": "guide-010",
     "guideNumber": 10,
-    "name": "#EVERYDAY-010",
+    "name": "hashTAG Campus ARM 14 · 010",
     "use": "Everyday / student",
     "title": "Classes, study and daily use",
     "screen": "14-inch 2.2K IPS, 60Hz, 350 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "24GB LPDDR5X-7500 (soldered)",
     "ramGb": 24,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -414,13 +432,13 @@ export const PRODUCTS = [
     "cpu": "Modern ARM laptop SoC",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 44999,
+    "price": 58990,
     "badge": "Everyday",
     "categories": [
       "student"
     ],
     "accent": "#a895ff",
-    "blurb": "Classes, study and daily use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Classes, study and daily use. Configured with 24GB LPDDR5X-7500 (soldered), 1TB PCIe 4.0 NVMe SSD, Modern ARM laptop SoC and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 60Wh, 9–12h mixed use",
       "Charging · 90W USB-C PD",
@@ -439,17 +457,19 @@ export const PRODUCTS = [
       "cooling": "Single fan, dual heat pipes, rear exhaust",
       "body": "Full aluminium chassis, 1.25–1.5kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/student.jpg",
+    "imageAlt": "hashTAG Campus ARM 14 · 010 — Everyday / student laptop"
   },
   {
     "id": "guide-011",
     "guideNumber": 11,
-    "name": "#CODE-011",
+    "name": "hashTAG Code 14 · 011",
     "use": "Programming / software development",
     "title": "Software development and multitasking",
     "screen": "14-inch 2.5K IPS, 90Hz, 400 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "32GB LPDDR5X-7500/8533 (soldered)",
     "ramGb": 32,
     "storage": "2TB PCIe 4.0 NVMe SSD",
@@ -458,13 +478,13 @@ export const PRODUCTS = [
     "cpu": "High-performance 8-core CPU with strong sustained power",
     "gpu": "Integrated GPU",
     "graphicsType": "integrated",
-    "price": 74999,
+    "price": 90990,
     "badge": "Programming",
     "categories": [
       "programming"
     ],
     "accent": "#ffad8e",
-    "blurb": "Software development and multitasking. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Software development and multitasking. Configured with 32GB LPDDR5X-7500/8533 (soldered), 2TB PCIe 4.0 NVMe SSD, High-performance 8-core CPU with strong sustained power and Integrated GPU. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 75Wh, 8–11h mixed use",
       "Charging · 90W USB-C PD",
@@ -483,17 +503,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, vapor chamber, large intake",
       "body": "Rigid aluminium chassis, 1.6–1.9kg",
       "notes": "Two USB-C/USB4 ports, HDMI, Wi-Fi 6E/7, good keyboard and RAM upgrade path."
-    }
+    },
+    "imageUrl": "/laptops/programming.jpg",
+    "imageAlt": "hashTAG Code 14 · 011 — Programming / software development laptop"
   },
   {
     "id": "guide-012",
     "guideNumber": 12,
-    "name": "#CODE-012",
+    "name": "hashTAG DevCore 16 · 012",
     "use": "Programming / software development",
     "title": "Software development and multitasking",
     "screen": "16-inch 2560×1600 IPS, 120Hz, 400 nits",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB DDR5-5600, upgradeable",
     "ramGb": 64,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -502,13 +524,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 10–12-core hybrid CPU",
     "gpu": "Strong integrated GPU / NPU",
     "graphicsType": "integrated",
-    "price": 84999,
+    "price": 108990,
     "badge": "Programming",
     "categories": [
       "programming"
     ],
     "accent": "#b9f66a",
-    "blurb": "Software development and multitasking. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Software development and multitasking. Configured with 64GB DDR5-5600, upgradeable, 1TB PCIe 4.0 NVMe SSD, Current-gen 10–12-core hybrid CPU and Strong integrated GPU / NPU. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 75Wh, 8–11h mixed use",
       "Charging · 100W USB-C PD 3.0/3.1",
@@ -527,17 +549,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, two heat pipes, rear + side exhaust",
       "body": "Rigid aluminium chassis, 1.6–1.9kg",
       "notes": "Two USB-C/USB4 ports, HDMI, Wi-Fi 6E/7, good keyboard and RAM upgrade path."
-    }
+    },
+    "imageUrl": "/laptops/programming.jpg",
+    "imageAlt": "hashTAG DevCore 16 · 012 — Programming / software development laptop"
   },
   {
     "id": "guide-013",
     "guideNumber": 13,
-    "name": "#CODE-013",
+    "name": "hashTAG Code Pro OLED 14 · 013",
     "use": "Programming / software development",
     "title": "Software development and multitasking",
     "screen": "14-inch 2.8K OLED, 120Hz, 400 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "32GB LPDDR5X-7500/8533 (soldered)",
     "ramGb": 32,
     "storage": "1TB PCIe 5.0 NVMe SSD with adequate cooling",
@@ -546,13 +570,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 8-core performance CPU",
     "gpu": "Entry dedicated GPU, 6GB VRAM",
     "graphicsType": "dedicated",
-    "price": 89999,
+    "price": 111990,
     "badge": "Programming",
     "categories": [
       "programming"
     ],
     "accent": "#82e1d0",
-    "blurb": "Software development and multitasking. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Software development and multitasking. Configured with 32GB LPDDR5X-7500/8533 (soldered), 1TB PCIe 5.0 NVMe SSD with adequate cooling, Current-gen 8-core performance CPU and Entry dedicated GPU, 6GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 75Wh, 8–11h mixed use",
       "Charging · 100W USB-C PD; full performance may need higher-wattage adapter",
@@ -571,12 +595,14 @@ export const PRODUCTS = [
       "cooling": "Dual fans, separate CPU/GPU heat paths",
       "body": "Rigid aluminium chassis, 1.6–1.9kg",
       "notes": "Two USB-C/USB4 ports, HDMI, Wi-Fi 6E/7, good keyboard and RAM upgrade path."
-    }
+    },
+    "imageUrl": "/laptops/programming.jpg",
+    "imageAlt": "hashTAG Code Pro OLED 14 · 013 — Programming / software development laptop"
   },
   {
     "id": "guide-014",
     "guideNumber": 14,
-    "name": "#CODE-014",
+    "name": "hashTAG DevARM 15 · 014",
     "use": "Programming / software development",
     "title": "Software development and multitasking",
     "screen": "15.6-inch 2.5K IPS, 120Hz, 350 nits",
@@ -590,13 +616,13 @@ export const PRODUCTS = [
     "cpu": "ARM SoC with strong multi-core performance (check tool compatibility)",
     "gpu": "Integrated GPU",
     "graphicsType": "integrated",
-    "price": 84999,
+    "price": 94990,
     "badge": "Programming",
     "categories": [
       "programming"
     ],
     "accent": "#a895ff",
-    "blurb": "Software development and multitasking. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Software development and multitasking. Configured with 64GB DDR5-5600, upgradeable, 2TB PCIe 4.0 NVMe SSD, ARM SoC with strong multi-core performance (check tool compatibility) and Integrated GPU. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 75Wh, 8–11h mixed use",
       "Charging · 90W USB-C PD",
@@ -615,17 +641,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, vapor chamber, large intake",
       "body": "Rigid aluminium chassis, 1.6–1.9kg",
       "notes": "Two USB-C/USB4 ports, HDMI, Wi-Fi 6E/7, good keyboard and RAM upgrade path."
-    }
+    },
+    "imageUrl": "/laptops/programming.jpg",
+    "imageAlt": "hashTAG DevARM 15 · 014 — Programming / software development laptop"
   },
   {
     "id": "guide-015",
     "guideNumber": 15,
-    "name": "#CODE-015",
+    "name": "hashTAG Code 14 · 015",
     "use": "Programming / software development",
     "title": "Software development and multitasking",
     "screen": "14-inch 2.5K IPS, 90Hz, 400 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "32GB LPDDR5X-7500/8533 (soldered)",
     "ramGb": 32,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -634,13 +662,13 @@ export const PRODUCTS = [
     "cpu": "High-performance 8-core CPU with strong sustained power",
     "gpu": "Strong integrated GPU / NPU",
     "graphicsType": "integrated",
-    "price": 69999,
+    "price": 86990,
     "badge": "Programming",
     "categories": [
       "programming"
     ],
     "accent": "#ffad8e",
-    "blurb": "Software development and multitasking. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Software development and multitasking. Configured with 32GB LPDDR5X-7500/8533 (soldered), 1TB PCIe 4.0 NVMe SSD, High-performance 8-core CPU with strong sustained power and Strong integrated GPU / NPU. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 75Wh, 8–11h mixed use",
       "Charging · 100W USB-C PD 3.0/3.1",
@@ -659,17 +687,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, two heat pipes, rear + side exhaust",
       "body": "Rigid aluminium chassis, 1.6–1.9kg",
       "notes": "Two USB-C/USB4 ports, HDMI, Wi-Fi 6E/7, good keyboard and RAM upgrade path."
-    }
+    },
+    "imageUrl": "/laptops/programming.jpg",
+    "imageAlt": "hashTAG Code 14 · 015 — Programming / software development laptop"
   },
   {
     "id": "guide-016",
     "guideNumber": 16,
-    "name": "#CODE-016",
+    "name": "hashTAG DevCore RTX 16 · 016",
     "use": "Programming / software development",
     "title": "Software development and multitasking",
     "screen": "16-inch 2560×1600 IPS, 120Hz, 400 nits",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB DDR5-5600, upgradeable",
     "ramGb": 64,
     "storage": "1TB PCIe 5.0 NVMe SSD with adequate cooling",
@@ -678,13 +708,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 10–12-core hybrid CPU",
     "gpu": "Entry dedicated GPU, 6GB VRAM",
     "graphicsType": "dedicated",
-    "price": 94999,
+    "price": 125990,
     "badge": "Programming",
     "categories": [
       "programming"
     ],
     "accent": "#b9f66a",
-    "blurb": "Software development and multitasking. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Software development and multitasking. Configured with 64GB DDR5-5600, upgradeable, 1TB PCIe 5.0 NVMe SSD with adequate cooling, Current-gen 10–12-core hybrid CPU and Entry dedicated GPU, 6GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 75Wh, 8–11h mixed use",
       "Charging · 100W USB-C PD; full performance may need higher-wattage adapter",
@@ -703,17 +733,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, separate CPU/GPU heat paths",
       "body": "Rigid aluminium chassis, 1.6–1.9kg",
       "notes": "Two USB-C/USB4 ports, HDMI, Wi-Fi 6E/7, good keyboard and RAM upgrade path."
-    }
+    },
+    "imageUrl": "/laptops/programming.jpg",
+    "imageAlt": "hashTAG DevCore RTX 16 · 016 — Programming / software development laptop"
   },
   {
     "id": "guide-017",
     "guideNumber": 17,
-    "name": "#CODE-017",
+    "name": "hashTAG Code OLED 14 · 017",
     "use": "Programming / software development",
     "title": "Software development and multitasking",
     "screen": "14-inch 2.8K OLED, 120Hz, 400 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "32GB LPDDR5X-7500/8533 (soldered)",
     "ramGb": 32,
     "storage": "2TB PCIe 4.0 NVMe SSD",
@@ -722,13 +754,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 8-core performance CPU",
     "gpu": "Integrated GPU",
     "graphicsType": "integrated",
-    "price": 84999,
+    "price": 98990,
     "badge": "Programming",
     "categories": [
       "programming"
     ],
     "accent": "#82e1d0",
-    "blurb": "Software development and multitasking. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Software development and multitasking. Configured with 32GB LPDDR5X-7500/8533 (soldered), 2TB PCIe 4.0 NVMe SSD, Current-gen 8-core performance CPU and Integrated GPU. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 75Wh, 8–11h mixed use",
       "Charging · 90W USB-C PD",
@@ -747,12 +779,14 @@ export const PRODUCTS = [
       "cooling": "Dual fans, vapor chamber, large intake",
       "body": "Rigid aluminium chassis, 1.6–1.9kg",
       "notes": "Two USB-C/USB4 ports, HDMI, Wi-Fi 6E/7, good keyboard and RAM upgrade path."
-    }
+    },
+    "imageUrl": "/laptops/programming.jpg",
+    "imageAlt": "hashTAG Code OLED 14 · 017 — Programming / software development laptop"
   },
   {
     "id": "guide-018",
     "guideNumber": 18,
-    "name": "#CODE-018",
+    "name": "hashTAG DevARM 15 · 018",
     "use": "Programming / software development",
     "title": "Software development and multitasking",
     "screen": "15.6-inch 2.5K IPS, 120Hz, 350 nits",
@@ -766,13 +800,13 @@ export const PRODUCTS = [
     "cpu": "ARM SoC with strong multi-core performance (check tool compatibility)",
     "gpu": "Strong integrated GPU / NPU",
     "graphicsType": "integrated",
-    "price": 79999,
+    "price": 90990,
     "badge": "Programming",
     "categories": [
       "programming"
     ],
     "accent": "#a895ff",
-    "blurb": "Software development and multitasking. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Software development and multitasking. Configured with 64GB DDR5-5600, upgradeable, 1TB PCIe 4.0 NVMe SSD, ARM SoC with strong multi-core performance (check tool compatibility) and Strong integrated GPU / NPU. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 75Wh, 8–11h mixed use",
       "Charging · 100W USB-C PD 3.0/3.1",
@@ -791,17 +825,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, two heat pipes, rear + side exhaust",
       "body": "Rigid aluminium chassis, 1.6–1.9kg",
       "notes": "Two USB-C/USB4 ports, HDMI, Wi-Fi 6E/7, good keyboard and RAM upgrade path."
-    }
+    },
+    "imageUrl": "/laptops/programming.jpg",
+    "imageAlt": "hashTAG DevARM 15 · 018 — Programming / software development laptop"
   },
   {
     "id": "guide-019",
     "guideNumber": 19,
-    "name": "#CODE-019",
+    "name": "hashTAG DevCore RTX 16 · 019",
     "use": "Programming / software development",
     "title": "Software development and multitasking",
     "screen": "14-inch 2.5K IPS, 90Hz, 400 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "32GB LPDDR5X-7500/8533 (soldered)",
     "ramGb": 32,
     "storage": "1TB PCIe 5.0 NVMe SSD with adequate cooling",
@@ -810,13 +846,13 @@ export const PRODUCTS = [
     "cpu": "High-performance 8-core CPU with strong sustained power",
     "gpu": "Entry dedicated GPU, 6GB VRAM",
     "graphicsType": "dedicated",
-    "price": 79999,
+    "price": 103990,
     "badge": "Programming",
     "categories": [
       "programming"
     ],
     "accent": "#ffad8e",
-    "blurb": "Software development and multitasking. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Software development and multitasking. Configured with 32GB LPDDR5X-7500/8533 (soldered), 1TB PCIe 5.0 NVMe SSD with adequate cooling, High-performance 8-core CPU with strong sustained power and Entry dedicated GPU, 6GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 75Wh, 8–11h mixed use",
       "Charging · 100W USB-C PD; full performance may need higher-wattage adapter",
@@ -835,17 +871,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, separate CPU/GPU heat paths",
       "body": "Rigid aluminium chassis, 1.6–1.9kg",
       "notes": "Two USB-C/USB4 ports, HDMI, Wi-Fi 6E/7, good keyboard and RAM upgrade path."
-    }
+    },
+    "imageUrl": "/laptops/programming.jpg",
+    "imageAlt": "hashTAG DevCore RTX 16 · 019 — Programming / software development laptop"
   },
   {
     "id": "guide-020",
     "guideNumber": 20,
-    "name": "#CODE-020",
+    "name": "hashTAG DevCore 16 · 020",
     "use": "Programming / software development",
     "title": "Software development and multitasking",
     "screen": "16-inch 2560×1600 IPS, 120Hz, 400 nits",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB DDR5-5600, upgradeable",
     "ramGb": 64,
     "storage": "2TB PCIe 4.0 NVMe SSD",
@@ -854,13 +892,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 10–12-core hybrid CPU",
     "gpu": "Integrated GPU",
     "graphicsType": "integrated",
-    "price": 89999,
+    "price": 112990,
     "badge": "Programming",
     "categories": [
       "programming"
     ],
     "accent": "#b9f66a",
-    "blurb": "Software development and multitasking. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Software development and multitasking. Configured with 64GB DDR5-5600, upgradeable, 2TB PCIe 4.0 NVMe SSD, Current-gen 10–12-core hybrid CPU and Integrated GPU. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 75Wh, 8–11h mixed use",
       "Charging · 90W USB-C PD",
@@ -879,17 +917,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, vapor chamber, large intake",
       "body": "Rigid aluminium chassis, 1.6–1.9kg",
       "notes": "Two USB-C/USB4 ports, HDMI, Wi-Fi 6E/7, good keyboard and RAM upgrade path."
-    }
+    },
+    "imageUrl": "/laptops/programming.jpg",
+    "imageAlt": "hashTAG DevCore 16 · 020 — Programming / software development laptop"
   },
   {
     "id": "guide-021",
     "guideNumber": 21,
-    "name": "#WORK-021",
+    "name": "hashTAG Office Shield 16 · 021",
     "use": "Business / office professional",
     "title": "Office, video calls and business travel",
     "screen": "16-inch 1920×1200 IPS, matte, 350 nits",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "32GB LPDDR5X-7500",
     "ramGb": 32,
     "storage": "1TB PCIe 4.0 NVMe SSD, hardware encryption support",
@@ -898,13 +938,13 @@ export const PRODUCTS = [
     "cpu": "Efficient current-gen 6–8-core CPU",
     "gpu": "Integrated graphics",
     "graphicsType": "integrated",
-    "price": 59999,
+    "price": 60990,
     "badge": "Business",
     "categories": [
       "professional"
     ],
     "accent": "#82e1d0",
-    "blurb": "Office, video calls and business travel. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Office, video calls and business travel. Configured with 32GB LPDDR5X-7500, 1TB PCIe 4.0 NVMe SSD, hardware encryption support, Efficient current-gen 6–8-core CPU and Integrated graphics. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 57Wh, 9–12h mixed use",
       "Charging · 90W USB-C PD",
@@ -923,17 +963,19 @@ export const PRODUCTS = [
       "cooling": "Low-power fanless design if thermally validated",
       "body": "MIL-STD-tested style chassis, aluminium lid, 1.2–1.5kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/professional.jpg",
+    "imageAlt": "hashTAG Office Shield 16 · 021 — Business / office professional laptop"
   },
   {
     "id": "guide-022",
     "guideNumber": 22,
-    "name": "#WORK-022",
+    "name": "hashTAG Exec Mag 16 · 022",
     "use": "Business / office professional",
     "title": "Office, video calls and business travel",
     "screen": "16-inch 1920×1200 IPS, matte, 350 nits",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "16GB LPDDR5X-6400/7500",
     "ramGb": 16,
     "storage": "1TB PCIe 4.0 NVMe SSD, hardware encryption support",
@@ -942,13 +984,13 @@ export const PRODUCTS = [
     "cpu": "Business-class 8-core CPU with NPU",
     "gpu": "Integrated graphics with hardware video encode/decode",
     "graphicsType": "integrated",
-    "price": 54999,
+    "price": 60990,
     "badge": "Business",
     "categories": [
       "professional"
     ],
     "accent": "#a895ff",
-    "blurb": "Office, video calls and business travel. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Office, video calls and business travel. Configured with 16GB LPDDR5X-6400/7500, 1TB PCIe 4.0 NVMe SSD, hardware encryption support, Business-class 8-core CPU with NPU and Integrated graphics with hardware video encode/decode. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 65Wh, 10–13h mixed use",
       "Charging · 65W USB-C PD",
@@ -967,17 +1009,19 @@ export const PRODUCTS = [
       "cooling": "Low-power fanless design if thermally validated",
       "body": "Magnesium-alloy chassis, spill-resistant keyboard, 1.2–1.4kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/professional.jpg",
+    "imageAlt": "hashTAG Exec Mag 16 · 022 — Business / office professional laptop"
   },
   {
     "id": "guide-023",
     "guideNumber": 23,
-    "name": "#WORK-023",
+    "name": "hashTAG Office ARM 16 · 023",
     "use": "Business / office professional",
     "title": "Office, video calls and business travel",
     "screen": "16-inch 1920×1200 IPS, matte, 350 nits",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "32GB DDR5-5600 SO-DIMM, upgradeable",
     "ramGb": 32,
     "storage": "1TB PCIe 4.0 NVMe SSD, hardware encryption support",
@@ -986,13 +1030,13 @@ export const PRODUCTS = [
     "cpu": "Efficient ARM laptop SoC (verify business app support)",
     "gpu": "Integrated graphics",
     "graphicsType": "integrated",
-    "price": 59999,
+    "price": 66990,
     "badge": "Business",
     "categories": [
       "professional"
     ],
     "accent": "#ffad8e",
-    "blurb": "Office, video calls and business travel. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Office, video calls and business travel. Configured with 32GB DDR5-5600 SO-DIMM, upgradeable, 1TB PCIe 4.0 NVMe SSD, hardware encryption support, Efficient ARM laptop SoC (verify business app support) and Integrated graphics. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 70Wh, 10–14h mixed use",
       "Charging · 65W USB-C PD with fast-charge support",
@@ -1011,17 +1055,19 @@ export const PRODUCTS = [
       "cooling": "Low-power fanless design if thermally validated",
       "body": "Aluminium chassis, reinforced hinge, 1.4–1.7kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/professional.jpg",
+    "imageAlt": "hashTAG Office ARM 16 · 023 — Business / office professional laptop"
   },
   {
     "id": "guide-024",
     "guideNumber": 24,
-    "name": "#WORK-024",
+    "name": "hashTAG Office Shield 16 · 024",
     "use": "Business / office professional",
     "title": "Office, video calls and business travel",
     "screen": "16-inch 1920×1200 IPS, matte, 350 nits",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "32GB LPDDR5X-7500",
     "ramGb": 32,
     "storage": "1TB PCIe 4.0 NVMe SSD, hardware encryption support",
@@ -1030,13 +1076,13 @@ export const PRODUCTS = [
     "cpu": "Efficient current-gen 6–8-core CPU",
     "gpu": "Integrated graphics with hardware video encode/decode",
     "graphicsType": "integrated",
-    "price": 59999,
+    "price": 60990,
     "badge": "Business",
     "categories": [
       "professional"
     ],
     "accent": "#b9f66a",
-    "blurb": "Office, video calls and business travel. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Office, video calls and business travel. Configured with 32GB LPDDR5X-7500, 1TB PCIe 4.0 NVMe SSD, hardware encryption support, Efficient current-gen 6–8-core CPU and Integrated graphics with hardware video encode/decode. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 57Wh, 9–12h mixed use",
       "Charging · 90W USB-C PD",
@@ -1055,17 +1101,19 @@ export const PRODUCTS = [
       "cooling": "Low-power fanless design if thermally validated",
       "body": "MIL-STD-tested style chassis, aluminium lid, 1.2–1.5kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/professional.jpg",
+    "imageAlt": "hashTAG Office Shield 16 · 024 — Business / office professional laptop"
   },
   {
     "id": "guide-025",
     "guideNumber": 25,
-    "name": "#WORK-025",
+    "name": "hashTAG Exec Mag 16 · 025",
     "use": "Business / office professional",
     "title": "Office, video calls and business travel",
     "screen": "16-inch 1920×1200 IPS, matte, 350 nits",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "16GB LPDDR5X-6400/7500",
     "ramGb": 16,
     "storage": "1TB PCIe 4.0 NVMe SSD, hardware encryption support",
@@ -1074,13 +1122,13 @@ export const PRODUCTS = [
     "cpu": "Business-class 8-core CPU with NPU",
     "gpu": "Integrated graphics",
     "graphicsType": "integrated",
-    "price": 54999,
+    "price": 60990,
     "badge": "Business",
     "categories": [
       "professional"
     ],
     "accent": "#82e1d0",
-    "blurb": "Office, video calls and business travel. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Office, video calls and business travel. Configured with 16GB LPDDR5X-6400/7500, 1TB PCIe 4.0 NVMe SSD, hardware encryption support, Business-class 8-core CPU with NPU and Integrated graphics. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 65Wh, 10–13h mixed use",
       "Charging · 65W USB-C PD",
@@ -1099,17 +1147,19 @@ export const PRODUCTS = [
       "cooling": "Low-power fanless design if thermally validated",
       "body": "Magnesium-alloy chassis, spill-resistant keyboard, 1.2–1.4kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/professional.jpg",
+    "imageAlt": "hashTAG Exec Mag 16 · 025 — Business / office professional laptop"
   },
   {
     "id": "guide-026",
     "guideNumber": 26,
-    "name": "#WORK-026",
+    "name": "hashTAG Office ARM 16 · 026",
     "use": "Business / office professional",
     "title": "Office, video calls and business travel",
     "screen": "16-inch 1920×1200 IPS, matte, 350 nits",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "32GB DDR5-5600 SO-DIMM, upgradeable",
     "ramGb": 32,
     "storage": "1TB PCIe 4.0 NVMe SSD, hardware encryption support",
@@ -1118,13 +1168,13 @@ export const PRODUCTS = [
     "cpu": "Efficient ARM laptop SoC (verify business app support)",
     "gpu": "Integrated graphics with hardware video encode/decode",
     "graphicsType": "integrated",
-    "price": 59999,
+    "price": 66990,
     "badge": "Business",
     "categories": [
       "professional"
     ],
     "accent": "#a895ff",
-    "blurb": "Office, video calls and business travel. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Office, video calls and business travel. Configured with 32GB DDR5-5600 SO-DIMM, upgradeable, 1TB PCIe 4.0 NVMe SSD, hardware encryption support, Efficient ARM laptop SoC (verify business app support) and Integrated graphics with hardware video encode/decode. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 70Wh, 10–14h mixed use",
       "Charging · 65W USB-C PD with fast-charge support",
@@ -1143,17 +1193,19 @@ export const PRODUCTS = [
       "cooling": "Low-power fanless design if thermally validated",
       "body": "Aluminium chassis, reinforced hinge, 1.4–1.7kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/professional.jpg",
+    "imageAlt": "hashTAG Office ARM 16 · 026 — Business / office professional laptop"
   },
   {
     "id": "guide-027",
     "guideNumber": 27,
-    "name": "#WORK-027",
+    "name": "hashTAG Office Shield 16 · 027",
     "use": "Business / office professional",
     "title": "Office, video calls and business travel",
     "screen": "16-inch 1920×1200 IPS, matte, 350 nits",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "32GB LPDDR5X-7500",
     "ramGb": 32,
     "storage": "1TB PCIe 4.0 NVMe SSD, hardware encryption support",
@@ -1162,13 +1214,13 @@ export const PRODUCTS = [
     "cpu": "Efficient current-gen 6–8-core CPU",
     "gpu": "Integrated graphics",
     "graphicsType": "integrated",
-    "price": 59999,
+    "price": 60990,
     "badge": "Business",
     "categories": [
       "professional"
     ],
     "accent": "#ffad8e",
-    "blurb": "Office, video calls and business travel. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Office, video calls and business travel. Configured with 32GB LPDDR5X-7500, 1TB PCIe 4.0 NVMe SSD, hardware encryption support, Efficient current-gen 6–8-core CPU and Integrated graphics. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 57Wh, 9–12h mixed use",
       "Charging · 90W USB-C PD",
@@ -1187,17 +1239,19 @@ export const PRODUCTS = [
       "cooling": "Low-power fanless design if thermally validated",
       "body": "MIL-STD-tested style chassis, aluminium lid, 1.2–1.5kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/professional.jpg",
+    "imageAlt": "hashTAG Office Shield 16 · 027 — Business / office professional laptop"
   },
   {
     "id": "guide-028",
     "guideNumber": 28,
-    "name": "#WORK-028",
+    "name": "hashTAG Exec Mag 16 · 028",
     "use": "Business / office professional",
     "title": "Office, video calls and business travel",
     "screen": "16-inch 1920×1200 IPS, matte, 350 nits",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "16GB LPDDR5X-6400/7500",
     "ramGb": 16,
     "storage": "1TB PCIe 4.0 NVMe SSD, hardware encryption support",
@@ -1206,13 +1260,13 @@ export const PRODUCTS = [
     "cpu": "Business-class 8-core CPU with NPU",
     "gpu": "Integrated graphics with hardware video encode/decode",
     "graphicsType": "integrated",
-    "price": 54999,
+    "price": 60990,
     "badge": "Business",
     "categories": [
       "professional"
     ],
     "accent": "#b9f66a",
-    "blurb": "Office, video calls and business travel. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Office, video calls and business travel. Configured with 16GB LPDDR5X-6400/7500, 1TB PCIe 4.0 NVMe SSD, hardware encryption support, Business-class 8-core CPU with NPU and Integrated graphics with hardware video encode/decode. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 65Wh, 10–13h mixed use",
       "Charging · 65W USB-C PD",
@@ -1231,17 +1285,19 @@ export const PRODUCTS = [
       "cooling": "Low-power fanless design if thermally validated",
       "body": "Magnesium-alloy chassis, spill-resistant keyboard, 1.2–1.4kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/professional.jpg",
+    "imageAlt": "hashTAG Exec Mag 16 · 028 — Business / office professional laptop"
   },
   {
     "id": "guide-029",
     "guideNumber": 29,
-    "name": "#WORK-029",
+    "name": "hashTAG Office ARM 16 · 029",
     "use": "Business / office professional",
     "title": "Office, video calls and business travel",
     "screen": "16-inch 1920×1200 IPS, matte, 350 nits",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "32GB DDR5-5600 SO-DIMM, upgradeable",
     "ramGb": 32,
     "storage": "1TB PCIe 4.0 NVMe SSD, hardware encryption support",
@@ -1250,13 +1306,13 @@ export const PRODUCTS = [
     "cpu": "Efficient ARM laptop SoC (verify business app support)",
     "gpu": "Integrated graphics",
     "graphicsType": "integrated",
-    "price": 59999,
+    "price": 66990,
     "badge": "Business",
     "categories": [
       "professional"
     ],
     "accent": "#82e1d0",
-    "blurb": "Office, video calls and business travel. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Office, video calls and business travel. Configured with 32GB DDR5-5600 SO-DIMM, upgradeable, 1TB PCIe 4.0 NVMe SSD, hardware encryption support, Efficient ARM laptop SoC (verify business app support) and Integrated graphics. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 70Wh, 10–14h mixed use",
       "Charging · 65W USB-C PD with fast-charge support",
@@ -1275,17 +1331,19 @@ export const PRODUCTS = [
       "cooling": "Low-power fanless design if thermally validated",
       "body": "Aluminium chassis, reinforced hinge, 1.4–1.7kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/professional.jpg",
+    "imageAlt": "hashTAG Office ARM 16 · 029 — Business / office professional laptop"
   },
   {
     "id": "guide-030",
     "guideNumber": 30,
-    "name": "#WORK-030",
+    "name": "hashTAG Office Shield 16 · 030",
     "use": "Business / office professional",
     "title": "Office, video calls and business travel",
     "screen": "16-inch 1920×1200 IPS, matte, 350 nits",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "32GB LPDDR5X-7500",
     "ramGb": 32,
     "storage": "1TB PCIe 4.0 NVMe SSD, hardware encryption support",
@@ -1294,13 +1352,13 @@ export const PRODUCTS = [
     "cpu": "Efficient current-gen 6–8-core CPU",
     "gpu": "Integrated graphics with hardware video encode/decode",
     "graphicsType": "integrated",
-    "price": 59999,
+    "price": 60990,
     "badge": "Business",
     "categories": [
       "professional"
     ],
     "accent": "#a895ff",
-    "blurb": "Office, video calls and business travel. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Office, video calls and business travel. Configured with 32GB LPDDR5X-7500, 1TB PCIe 4.0 NVMe SSD, hardware encryption support, Efficient current-gen 6–8-core CPU and Integrated graphics with hardware video encode/decode. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 57Wh, 9–12h mixed use",
       "Charging · 90W USB-C PD",
@@ -1319,17 +1377,19 @@ export const PRODUCTS = [
       "cooling": "Low-power fanless design if thermally validated",
       "body": "MIL-STD-tested style chassis, aluminium lid, 1.2–1.5kg",
       "notes": "Wi-Fi 6E/7, Bluetooth 5.3+, 1080p webcam, USB-C data/video/charging, HDMI and audio jack."
-    }
+    },
+    "imageUrl": "/laptops/professional.jpg",
+    "imageAlt": "hashTAG Office Shield 16 · 030 — Business / office professional laptop"
   },
   {
     "id": "guide-031",
     "guideNumber": 31,
-    "name": "#CREATE-031",
+    "name": "hashTAG Canvas OLED 16 · 031",
     "use": "Creator / photo editing",
     "title": "Photo editing and colour-sensitive creative work",
     "screen": "16-inch 2.8K OLED, 120Hz, 100% DCI-P3, factory calibrated",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -1338,13 +1398,13 @@ export const PRODUCTS = [
     "cpu": "High-end 12-core CPU with strong single-core speed",
     "gpu": "High-end integrated GPU with shared high-bandwidth memory",
     "graphicsType": "integrated",
-    "price": 124999,
+    "price": 141990,
     "badge": "Creator",
     "categories": [
       "creator"
     ],
     "accent": "#ffad8e",
-    "blurb": "Photo editing and colour-sensitive creative work. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Photo editing and colour-sensitive creative work. Configured with 64GB DDR5-5600/6400 upgradeable, 1TB PCIe 4.0 NVMe SSD, High-end 12-core CPU with strong single-core speed and High-end integrated GPU with shared high-bandwidth memory. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, 6–9h light use",
       "Charging · 140W USB-C PD 3.1",
@@ -1363,17 +1423,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, vapor chamber, large exhausts",
       "body": "Aluminium-magnesium chassis, 1.6–2.0kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/creator.jpg",
+    "imageAlt": "hashTAG Canvas OLED 16 · 031 — Creator / photo editing laptop"
   },
   {
     "id": "guide-032",
     "guideNumber": 32,
-    "name": "#CREATE-032",
+    "name": "hashTAG Canvas Studio 16 · 032",
     "use": "Creator / photo editing",
     "title": "Photo editing and colour-sensitive creative work",
     "screen": "16-inch 3.2K IPS, 120Hz, 100% DCI-P3, 500 nits",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "2TB PCIe 4.0 NVMe SSD",
@@ -1382,13 +1444,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 10–14-core performance CPU",
     "gpu": "High-end integrated GPU with shared high-bandwidth memory",
     "graphicsType": "integrated",
-    "price": 119999,
+    "price": 136990,
     "badge": "Creator",
     "categories": [
       "creator"
     ],
     "accent": "#b9f66a",
-    "blurb": "Photo editing and colour-sensitive creative work. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Photo editing and colour-sensitive creative work. Configured with 64GB DDR5-5600/6400 upgradeable, 2TB PCIe 4.0 NVMe SSD, Current-gen 10–14-core performance CPU and High-end integrated GPU with shared high-bandwidth memory. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 75Wh, 6–9h light use",
       "Charging · 140W USB-C PD 3.1",
@@ -1407,17 +1469,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, three heat pipes, separate GPU cooling",
       "body": "CNC aluminium chassis, 1.7–2.1kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/creator.jpg",
+    "imageAlt": "hashTAG Canvas Studio 16 · 032 — Creator / photo editing laptop"
   },
   {
     "id": "guide-033",
     "guideNumber": 33,
-    "name": "#CREATE-033",
+    "name": "hashTAG Canvas ARM 14 · 033",
     "use": "Creator / photo editing",
     "title": "Photo editing and colour-sensitive creative work",
     "screen": "14-inch 2.8K OLED, 120Hz, 100% DCI-P3",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "2TB PCIe 5.0 NVMe SSD",
@@ -1426,13 +1490,13 @@ export const PRODUCTS = [
     "cpu": "Creator-class ARM SoC with high-bandwidth unified memory",
     "gpu": "High-end integrated GPU with shared high-bandwidth memory",
     "graphicsType": "integrated",
-    "price": 129999,
+    "price": 147990,
     "badge": "Creator",
     "categories": [
       "creator"
     ],
     "accent": "#82e1d0",
-    "blurb": "Photo editing and colour-sensitive creative work. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Photo editing and colour-sensitive creative work. Configured with 64GB DDR5-5600/6400 upgradeable, 2TB PCIe 5.0 NVMe SSD, Creator-class ARM SoC with high-bandwidth unified memory and High-end integrated GPU with shared high-bandwidth memory. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 90Wh, 7–10h light use",
       "Charging · 140W USB-C PD 3.1",
@@ -1451,17 +1515,19 @@ export const PRODUCTS = [
       "cooling": "Large dual-fan cooling with dust filters",
       "body": "Rigid aluminium chassis, 1.8–2.2kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/creator.jpg",
+    "imageAlt": "hashTAG Canvas ARM 14 · 033 — Creator / photo editing laptop"
   },
   {
     "id": "guide-034",
     "guideNumber": 34,
-    "name": "#CREATE-034",
+    "name": "hashTAG Canvas OLED 16 · 034",
     "use": "Creator / photo editing",
     "title": "Photo editing and colour-sensitive creative work",
     "screen": "16-inch 2.8K OLED, 120Hz, 100% DCI-P3, factory calibrated",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -1470,13 +1536,13 @@ export const PRODUCTS = [
     "cpu": "High-end 12-core CPU with strong single-core speed",
     "gpu": "High-end integrated GPU with shared high-bandwidth memory",
     "graphicsType": "integrated",
-    "price": 124999,
+    "price": 141990,
     "badge": "Creator",
     "categories": [
       "creator"
     ],
     "accent": "#a895ff",
-    "blurb": "Photo editing and colour-sensitive creative work. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Photo editing and colour-sensitive creative work. Configured with 64GB DDR5-5600/6400 upgradeable, 1TB PCIe 4.0 NVMe SSD, High-end 12-core CPU with strong single-core speed and High-end integrated GPU with shared high-bandwidth memory. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, 6–9h light use",
       "Charging · 140W USB-C PD 3.1",
@@ -1495,17 +1561,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, vapor chamber, large exhausts",
       "body": "Aluminium-magnesium chassis, 1.6–2.0kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/creator.jpg",
+    "imageAlt": "hashTAG Canvas OLED 16 · 034 — Creator / photo editing laptop"
   },
   {
     "id": "guide-035",
     "guideNumber": 35,
-    "name": "#CREATE-035",
+    "name": "hashTAG Canvas Studio 16 · 035",
     "use": "Creator / photo editing",
     "title": "Photo editing and colour-sensitive creative work",
     "screen": "16-inch 3.2K IPS, 120Hz, 100% DCI-P3, 500 nits",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "2TB PCIe 4.0 NVMe SSD",
@@ -1514,13 +1582,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 10–14-core performance CPU",
     "gpu": "High-end integrated GPU with shared high-bandwidth memory",
     "graphicsType": "integrated",
-    "price": 119999,
+    "price": 136990,
     "badge": "Creator",
     "categories": [
       "creator"
     ],
     "accent": "#ffad8e",
-    "blurb": "Photo editing and colour-sensitive creative work. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Photo editing and colour-sensitive creative work. Configured with 64GB DDR5-5600/6400 upgradeable, 2TB PCIe 4.0 NVMe SSD, Current-gen 10–14-core performance CPU and High-end integrated GPU with shared high-bandwidth memory. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 75Wh, 6–9h light use",
       "Charging · 140W USB-C PD 3.1",
@@ -1539,17 +1607,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, three heat pipes, separate GPU cooling",
       "body": "CNC aluminium chassis, 1.7–2.1kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/creator.jpg",
+    "imageAlt": "hashTAG Canvas Studio 16 · 035 — Creator / photo editing laptop"
   },
   {
     "id": "guide-036",
     "guideNumber": 36,
-    "name": "#CREATE-036",
+    "name": "hashTAG Canvas ARM 14 · 036",
     "use": "Creator / photo editing",
     "title": "Photo editing and colour-sensitive creative work",
     "screen": "14-inch 2.8K OLED, 120Hz, 100% DCI-P3",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "2TB PCIe 5.0 NVMe SSD",
@@ -1558,13 +1628,13 @@ export const PRODUCTS = [
     "cpu": "Creator-class ARM SoC with high-bandwidth unified memory",
     "gpu": "High-end integrated GPU with shared high-bandwidth memory",
     "graphicsType": "integrated",
-    "price": 129999,
+    "price": 147990,
     "badge": "Creator",
     "categories": [
       "creator"
     ],
     "accent": "#b9f66a",
-    "blurb": "Photo editing and colour-sensitive creative work. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Photo editing and colour-sensitive creative work. Configured with 64GB DDR5-5600/6400 upgradeable, 2TB PCIe 5.0 NVMe SSD, Creator-class ARM SoC with high-bandwidth unified memory and High-end integrated GPU with shared high-bandwidth memory. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 90Wh, 7–10h light use",
       "Charging · 140W USB-C PD 3.1",
@@ -1583,17 +1653,19 @@ export const PRODUCTS = [
       "cooling": "Large dual-fan cooling with dust filters",
       "body": "Rigid aluminium chassis, 1.8–2.2kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/creator.jpg",
+    "imageAlt": "hashTAG Canvas ARM 14 · 036 — Creator / photo editing laptop"
   },
   {
     "id": "guide-037",
     "guideNumber": 37,
-    "name": "#CREATE-037",
+    "name": "hashTAG Canvas OLED 16 · 037",
     "use": "Creator / photo editing",
     "title": "Photo editing and colour-sensitive creative work",
     "screen": "16-inch 2.8K OLED, 120Hz, 100% DCI-P3, factory calibrated",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -1602,13 +1674,13 @@ export const PRODUCTS = [
     "cpu": "High-end 12-core CPU with strong single-core speed",
     "gpu": "High-end integrated GPU with shared high-bandwidth memory",
     "graphicsType": "integrated",
-    "price": 124999,
+    "price": 141990,
     "badge": "Creator",
     "categories": [
       "creator"
     ],
     "accent": "#82e1d0",
-    "blurb": "Photo editing and colour-sensitive creative work. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Photo editing and colour-sensitive creative work. Configured with 64GB DDR5-5600/6400 upgradeable, 1TB PCIe 4.0 NVMe SSD, High-end 12-core CPU with strong single-core speed and High-end integrated GPU with shared high-bandwidth memory. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, 6–9h light use",
       "Charging · 140W USB-C PD 3.1",
@@ -1627,17 +1699,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, vapor chamber, large exhausts",
       "body": "Aluminium-magnesium chassis, 1.6–2.0kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/creator.jpg",
+    "imageAlt": "hashTAG Canvas OLED 16 · 037 — Creator / photo editing laptop"
   },
   {
     "id": "guide-038",
     "guideNumber": 38,
-    "name": "#CREATE-038",
+    "name": "hashTAG Canvas Studio 16 · 038",
     "use": "Creator / photo editing",
     "title": "Photo editing and colour-sensitive creative work",
     "screen": "16-inch 3.2K IPS, 120Hz, 100% DCI-P3, 500 nits",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "2TB PCIe 4.0 NVMe SSD",
@@ -1646,13 +1720,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 10–14-core performance CPU",
     "gpu": "High-end integrated GPU with shared high-bandwidth memory",
     "graphicsType": "integrated",
-    "price": 119999,
+    "price": 136990,
     "badge": "Creator",
     "categories": [
       "creator"
     ],
     "accent": "#a895ff",
-    "blurb": "Photo editing and colour-sensitive creative work. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Photo editing and colour-sensitive creative work. Configured with 64GB DDR5-5600/6400 upgradeable, 2TB PCIe 4.0 NVMe SSD, Current-gen 10–14-core performance CPU and High-end integrated GPU with shared high-bandwidth memory. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 75Wh, 6–9h light use",
       "Charging · 140W USB-C PD 3.1",
@@ -1671,17 +1745,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, three heat pipes, separate GPU cooling",
       "body": "CNC aluminium chassis, 1.7–2.1kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/creator.jpg",
+    "imageAlt": "hashTAG Canvas Studio 16 · 038 — Creator / photo editing laptop"
   },
   {
     "id": "guide-039",
     "guideNumber": 39,
-    "name": "#CREATE-039",
+    "name": "hashTAG Canvas ARM 14 · 039",
     "use": "Creator / photo editing",
     "title": "Photo editing and colour-sensitive creative work",
     "screen": "14-inch 2.8K OLED, 120Hz, 100% DCI-P3",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "2TB PCIe 5.0 NVMe SSD",
@@ -1690,13 +1766,13 @@ export const PRODUCTS = [
     "cpu": "Creator-class ARM SoC with high-bandwidth unified memory",
     "gpu": "High-end integrated GPU with shared high-bandwidth memory",
     "graphicsType": "integrated",
-    "price": 129999,
+    "price": 147990,
     "badge": "Creator",
     "categories": [
       "creator"
     ],
     "accent": "#ffad8e",
-    "blurb": "Photo editing and colour-sensitive creative work. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Photo editing and colour-sensitive creative work. Configured with 64GB DDR5-5600/6400 upgradeable, 2TB PCIe 5.0 NVMe SSD, Creator-class ARM SoC with high-bandwidth unified memory and High-end integrated GPU with shared high-bandwidth memory. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 90Wh, 7–10h light use",
       "Charging · 140W USB-C PD 3.1",
@@ -1715,17 +1791,19 @@ export const PRODUCTS = [
       "cooling": "Large dual-fan cooling with dust filters",
       "body": "Rigid aluminium chassis, 1.8–2.2kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/creator.jpg",
+    "imageAlt": "hashTAG Canvas ARM 14 · 039 — Creator / photo editing laptop"
   },
   {
     "id": "guide-040",
     "guideNumber": 40,
-    "name": "#CREATE-040",
+    "name": "hashTAG Canvas OLED 16 · 040",
     "use": "Creator / photo editing",
     "title": "Photo editing and colour-sensitive creative work",
     "screen": "16-inch 2.8K OLED, 120Hz, 100% DCI-P3, factory calibrated",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -1734,13 +1812,13 @@ export const PRODUCTS = [
     "cpu": "High-end 12-core CPU with strong single-core speed",
     "gpu": "High-end integrated GPU with shared high-bandwidth memory",
     "graphicsType": "integrated",
-    "price": 124999,
+    "price": 141990,
     "badge": "Creator",
     "categories": [
       "creator"
     ],
     "accent": "#b9f66a",
-    "blurb": "Photo editing and colour-sensitive creative work. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Photo editing and colour-sensitive creative work. Configured with 64GB DDR5-5600/6400 upgradeable, 1TB PCIe 4.0 NVMe SSD, High-end 12-core CPU with strong single-core speed and High-end integrated GPU with shared high-bandwidth memory. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, 6–9h light use",
       "Charging · 140W USB-C PD 3.1",
@@ -1759,17 +1837,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, vapor chamber, large exhausts",
       "body": "Aluminium-magnesium chassis, 1.6–2.0kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/creator.jpg",
+    "imageAlt": "hashTAG Canvas OLED 16 · 040 — Creator / photo editing laptop"
   },
   {
     "id": "guide-041",
     "guideNumber": 41,
-    "name": "#STUDIO-041",
+    "name": "hashTAG Frame 4K 16 · 041",
     "use": "Video editing / motion graphics",
     "title": "Video editing, motion graphics and rendering",
     "screen": "16-inch 4K OLED/Mini-LED, 120Hz, wide gamut",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "32GB DDR5-5600/6400 dual-channel",
     "ramGb": 32,
     "storage": "2TB PCIe 5.0 NVMe SSD",
@@ -1778,13 +1858,13 @@ export const PRODUCTS = [
     "cpu": "Creator-class SoC with high media-engine throughput",
     "gpu": "Dedicated GPU, 8GB VRAM minimum",
     "graphicsType": "dedicated",
-    "price": 154999,
+    "price": 155990,
     "badge": "Video editing",
     "categories": [
       "video"
     ],
     "accent": "#82e1d0",
-    "blurb": "Video editing, motion graphics and rendering. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Video editing, motion graphics and rendering. Configured with 32GB DDR5-5600/6400 dual-channel, 2TB PCIe 5.0 NVMe SSD, Creator-class SoC with high media-engine throughput and Dedicated GPU, 8GB VRAM minimum. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 5–8h light use",
       "Charging · 200W–280W dedicated adapter; USB-C PD for light work",
@@ -1803,17 +1883,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, multiple heat pipes, large intake area",
       "body": "Rigid aluminium chassis, 2.1–2.7kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/video.jpg",
+    "imageAlt": "hashTAG Frame 4K 16 · 041 — Video editing / motion graphics laptop"
   },
   {
     "id": "guide-042",
     "guideNumber": 42,
-    "name": "#STUDIO-042",
+    "name": "hashTAG Frame Pro 16 · 042",
     "use": "Video editing / motion graphics",
     "title": "Video editing, motion graphics and rendering",
     "screen": "16-inch 3.2K OLED, 120Hz, 100% DCI-P3, HDR",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "2TB PCIe 4.0 NVMe SSD",
@@ -1822,13 +1904,13 @@ export const PRODUCTS = [
     "cpu": "Creator-class SoC with high media-engine throughput",
     "gpu": "Dedicated GPU, 12GB VRAM",
     "graphicsType": "dedicated",
-    "price": 169999,
+    "price": 176990,
     "badge": "Video editing",
     "categories": [
       "video"
     ],
     "accent": "#a895ff",
-    "blurb": "Video editing, motion graphics and rendering. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Video editing, motion graphics and rendering. Configured with 64GB DDR5-5600/6400 upgradeable, 2TB PCIe 4.0 NVMe SSD, Creator-class SoC with high media-engine throughput and Dedicated GPU, 12GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 5–8h light use",
       "Charging · 240W dedicated adapter; USB-C PD fallback",
@@ -1847,17 +1929,19 @@ export const PRODUCTS = [
       "cooling": "Vapor chamber, dual high-capacity fans, four exhaust vents",
       "body": "Rigid aluminium chassis, 2.1–2.7kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/video.jpg",
+    "imageAlt": "hashTAG Frame Pro 16 · 042 — Video editing / motion graphics laptop"
   },
   {
     "id": "guide-043",
     "guideNumber": 43,
-    "name": "#STUDIO-043",
+    "name": "hashTAG Frame Cinema 17 · 043",
     "use": "Video editing / motion graphics",
     "title": "Video editing, motion graphics and rendering",
     "screen": "17-inch 2560×1600 IPS, 165Hz, 100% DCI-P3",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "64GB LPDDR5X high-bandwidth unified memory (platform dependent)",
     "ramGb": 64,
     "storage": "1TB + second M.2 slot for scratch drive",
@@ -1866,13 +1950,13 @@ export const PRODUCTS = [
     "cpu": "Creator-class SoC with high media-engine throughput",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 174999,
+    "price": 176990,
     "badge": "Video editing",
     "categories": [
       "video"
     ],
     "accent": "#ffad8e",
-    "blurb": "Video editing, motion graphics and rendering. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Video editing, motion graphics and rendering. Configured with 64GB LPDDR5X high-bandwidth unified memory (platform dependent), 1TB + second M.2 slot for scratch drive, Creator-class SoC with high media-engine throughput and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 5–8h light use",
       "Charging · 140W+ USB-C PD 3.1 if platform supports full input",
@@ -1891,17 +1975,19 @@ export const PRODUCTS = [
       "cooling": "Tri-fan or dual-fan high-volume cooling, GPU exhaust path",
       "body": "Rigid aluminium chassis, 2.1–2.7kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/video.jpg",
+    "imageAlt": "hashTAG Frame Cinema 17 · 043 — Video editing / motion graphics laptop"
   },
   {
     "id": "guide-044",
     "guideNumber": 44,
-    "name": "#STUDIO-044",
+    "name": "hashTAG Frame 4K 16 · 044",
     "use": "Video editing / motion graphics",
     "title": "Video editing, motion graphics and rendering",
     "screen": "16-inch 4K OLED/Mini-LED, 120Hz, wide gamut",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "32GB DDR5-5600/6400 dual-channel",
     "ramGb": 32,
     "storage": "2TB PCIe 5.0 NVMe SSD",
@@ -1910,13 +1996,13 @@ export const PRODUCTS = [
     "cpu": "Creator-class SoC with high media-engine throughput",
     "gpu": "Dedicated GPU, 8GB VRAM minimum",
     "graphicsType": "dedicated",
-    "price": 154999,
+    "price": 155990,
     "badge": "Video editing",
     "categories": [
       "video"
     ],
     "accent": "#b9f66a",
-    "blurb": "Video editing, motion graphics and rendering. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Video editing, motion graphics and rendering. Configured with 32GB DDR5-5600/6400 dual-channel, 2TB PCIe 5.0 NVMe SSD, Creator-class SoC with high media-engine throughput and Dedicated GPU, 8GB VRAM minimum. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 5–8h light use",
       "Charging · 200W–280W dedicated adapter; USB-C PD for light work",
@@ -1935,17 +2021,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, multiple heat pipes, large intake area",
       "body": "Rigid aluminium chassis, 2.1–2.7kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/video.jpg",
+    "imageAlt": "hashTAG Frame 4K 16 · 044 — Video editing / motion graphics laptop"
   },
   {
     "id": "guide-045",
     "guideNumber": 45,
-    "name": "#STUDIO-045",
+    "name": "hashTAG Frame Pro 16 · 045",
     "use": "Video editing / motion graphics",
     "title": "Video editing, motion graphics and rendering",
     "screen": "16-inch 3.2K OLED, 120Hz, 100% DCI-P3, HDR",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "2TB PCIe 4.0 NVMe SSD",
@@ -1954,13 +2042,13 @@ export const PRODUCTS = [
     "cpu": "Creator-class SoC with high media-engine throughput",
     "gpu": "Dedicated GPU, 12GB VRAM",
     "graphicsType": "dedicated",
-    "price": 169999,
+    "price": 176990,
     "badge": "Video editing",
     "categories": [
       "video"
     ],
     "accent": "#82e1d0",
-    "blurb": "Video editing, motion graphics and rendering. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Video editing, motion graphics and rendering. Configured with 64GB DDR5-5600/6400 upgradeable, 2TB PCIe 4.0 NVMe SSD, Creator-class SoC with high media-engine throughput and Dedicated GPU, 12GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 5–8h light use",
       "Charging · 240W dedicated adapter; USB-C PD fallback",
@@ -1979,17 +2067,19 @@ export const PRODUCTS = [
       "cooling": "Vapor chamber, dual high-capacity fans, four exhaust vents",
       "body": "Rigid aluminium chassis, 2.1–2.7kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/video.jpg",
+    "imageAlt": "hashTAG Frame Pro 16 · 045 — Video editing / motion graphics laptop"
   },
   {
     "id": "guide-046",
     "guideNumber": 46,
-    "name": "#STUDIO-046",
+    "name": "hashTAG Frame Cinema 17 · 046",
     "use": "Video editing / motion graphics",
     "title": "Video editing, motion graphics and rendering",
     "screen": "17-inch 2560×1600 IPS, 165Hz, 100% DCI-P3",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "64GB LPDDR5X high-bandwidth unified memory (platform dependent)",
     "ramGb": 64,
     "storage": "1TB + second M.2 slot for scratch drive",
@@ -1998,13 +2088,13 @@ export const PRODUCTS = [
     "cpu": "Creator-class SoC with high media-engine throughput",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 174999,
+    "price": 176990,
     "badge": "Video editing",
     "categories": [
       "video"
     ],
     "accent": "#a895ff",
-    "blurb": "Video editing, motion graphics and rendering. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Video editing, motion graphics and rendering. Configured with 64GB LPDDR5X high-bandwidth unified memory (platform dependent), 1TB + second M.2 slot for scratch drive, Creator-class SoC with high media-engine throughput and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 5–8h light use",
       "Charging · 140W+ USB-C PD 3.1 if platform supports full input",
@@ -2023,17 +2113,19 @@ export const PRODUCTS = [
       "cooling": "Tri-fan or dual-fan high-volume cooling, GPU exhaust path",
       "body": "Rigid aluminium chassis, 2.1–2.7kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/video.jpg",
+    "imageAlt": "hashTAG Frame Cinema 17 · 046 — Video editing / motion graphics laptop"
   },
   {
     "id": "guide-047",
     "guideNumber": 47,
-    "name": "#STUDIO-047",
+    "name": "hashTAG Frame 4K 16 · 047",
     "use": "Video editing / motion graphics",
     "title": "Video editing, motion graphics and rendering",
     "screen": "16-inch 4K OLED/Mini-LED, 120Hz, wide gamut",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "32GB DDR5-5600/6400 dual-channel",
     "ramGb": 32,
     "storage": "2TB PCIe 5.0 NVMe SSD",
@@ -2042,13 +2134,13 @@ export const PRODUCTS = [
     "cpu": "Creator-class SoC with high media-engine throughput",
     "gpu": "Dedicated GPU, 8GB VRAM minimum",
     "graphicsType": "dedicated",
-    "price": 154999,
+    "price": 155990,
     "badge": "Video editing",
     "categories": [
       "video"
     ],
     "accent": "#ffad8e",
-    "blurb": "Video editing, motion graphics and rendering. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Video editing, motion graphics and rendering. Configured with 32GB DDR5-5600/6400 dual-channel, 2TB PCIe 5.0 NVMe SSD, Creator-class SoC with high media-engine throughput and Dedicated GPU, 8GB VRAM minimum. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 5–8h light use",
       "Charging · 200W–280W dedicated adapter; USB-C PD for light work",
@@ -2067,17 +2159,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, multiple heat pipes, large intake area",
       "body": "Rigid aluminium chassis, 2.1–2.7kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/video.jpg",
+    "imageAlt": "hashTAG Frame 4K 16 · 047 — Video editing / motion graphics laptop"
   },
   {
     "id": "guide-048",
     "guideNumber": 48,
-    "name": "#STUDIO-048",
+    "name": "hashTAG Frame Pro 16 · 048",
     "use": "Video editing / motion graphics",
     "title": "Video editing, motion graphics and rendering",
     "screen": "16-inch 3.2K OLED, 120Hz, 100% DCI-P3, HDR",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "2TB PCIe 4.0 NVMe SSD",
@@ -2086,13 +2180,13 @@ export const PRODUCTS = [
     "cpu": "Creator-class SoC with high media-engine throughput",
     "gpu": "Dedicated GPU, 12GB VRAM",
     "graphicsType": "dedicated",
-    "price": 169999,
+    "price": 176990,
     "badge": "Video editing",
     "categories": [
       "video"
     ],
     "accent": "#b9f66a",
-    "blurb": "Video editing, motion graphics and rendering. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Video editing, motion graphics and rendering. Configured with 64GB DDR5-5600/6400 upgradeable, 2TB PCIe 4.0 NVMe SSD, Creator-class SoC with high media-engine throughput and Dedicated GPU, 12GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 5–8h light use",
       "Charging · 240W dedicated adapter; USB-C PD fallback",
@@ -2111,17 +2205,19 @@ export const PRODUCTS = [
       "cooling": "Vapor chamber, dual high-capacity fans, four exhaust vents",
       "body": "Rigid aluminium chassis, 2.1–2.7kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/video.jpg",
+    "imageAlt": "hashTAG Frame Pro 16 · 048 — Video editing / motion graphics laptop"
   },
   {
     "id": "guide-049",
     "guideNumber": 49,
-    "name": "#STUDIO-049",
+    "name": "hashTAG Frame Cinema 17 · 049",
     "use": "Video editing / motion graphics",
     "title": "Video editing, motion graphics and rendering",
     "screen": "17-inch 2560×1600 IPS, 165Hz, 100% DCI-P3",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "64GB LPDDR5X high-bandwidth unified memory (platform dependent)",
     "ramGb": 64,
     "storage": "1TB + second M.2 slot for scratch drive",
@@ -2130,13 +2226,13 @@ export const PRODUCTS = [
     "cpu": "Creator-class SoC with high media-engine throughput",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 174999,
+    "price": 176990,
     "badge": "Video editing",
     "categories": [
       "video"
     ],
     "accent": "#82e1d0",
-    "blurb": "Video editing, motion graphics and rendering. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Video editing, motion graphics and rendering. Configured with 64GB LPDDR5X high-bandwidth unified memory (platform dependent), 1TB + second M.2 slot for scratch drive, Creator-class SoC with high media-engine throughput and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 5–8h light use",
       "Charging · 140W+ USB-C PD 3.1 if platform supports full input",
@@ -2155,17 +2251,19 @@ export const PRODUCTS = [
       "cooling": "Tri-fan or dual-fan high-volume cooling, GPU exhaust path",
       "body": "Rigid aluminium chassis, 2.1–2.7kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/video.jpg",
+    "imageAlt": "hashTAG Frame Cinema 17 · 049 — Video editing / motion graphics laptop"
   },
   {
     "id": "guide-050",
     "guideNumber": 50,
-    "name": "#STUDIO-050",
+    "name": "hashTAG Frame 4K 16 · 050",
     "use": "Video editing / motion graphics",
     "title": "Video editing, motion graphics and rendering",
     "screen": "16-inch 4K OLED/Mini-LED, 120Hz, wide gamut",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "32GB DDR5-5600/6400 dual-channel",
     "ramGb": 32,
     "storage": "2TB PCIe 5.0 NVMe SSD",
@@ -2174,13 +2272,13 @@ export const PRODUCTS = [
     "cpu": "Creator-class SoC with high media-engine throughput",
     "gpu": "Dedicated GPU, 8GB VRAM minimum",
     "graphicsType": "dedicated",
-    "price": 154999,
+    "price": 155990,
     "badge": "Video editing",
     "categories": [
       "video"
     ],
     "accent": "#a895ff",
-    "blurb": "Video editing, motion graphics and rendering. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Video editing, motion graphics and rendering. Configured with 32GB DDR5-5600/6400 dual-channel, 2TB PCIe 5.0 NVMe SSD, Creator-class SoC with high media-engine throughput and Dedicated GPU, 8GB VRAM minimum. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 5–8h light use",
       "Charging · 200W–280W dedicated adapter; USB-C PD for light work",
@@ -2199,17 +2297,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, multiple heat pipes, large intake area",
       "body": "Rigid aluminium chassis, 2.1–2.7kg",
       "notes": "SD UHS-II reader preferred; 100% DCI-P3; factory calibration; USB4/Thunderbolt."
-    }
+    },
+    "imageUrl": "/laptops/video.jpg",
+    "imageAlt": "hashTAG Frame 4K 16 · 050 — Video editing / motion graphics laptop"
   },
   {
     "id": "guide-051",
     "guideNumber": 51,
-    "name": "#PLAY-051",
+    "name": "hashTAG Blaze Pro 17 · 051",
     "use": "Gaming / performance",
     "title": "Gaming and high-performance workloads",
     "screen": "17-inch 2560×1600 Mini-LED, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "32GB DDR5-5600/6400 dual-channel",
     "ramGb": 32,
     "storage": "1TB PCIe 4.0 + second M.2 slot",
@@ -2218,13 +2318,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 8-core high-performance CPU",
     "gpu": "Dedicated GPU, 12GB VRAM, 120W+ TGP class",
     "graphicsType": "dedicated",
-    "price": 134999,
+    "price": 133990,
     "badge": "Gaming",
     "categories": [
       "gaming"
     ],
     "accent": "#ffad8e",
-    "blurb": "Gaming and high-performance workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Gaming and high-performance workloads. Configured with 32GB DDR5-5600/6400 dual-channel, 1TB PCIe 4.0 + second M.2 slot, Current-gen 8-core high-performance CPU and Dedicated GPU, 12GB VRAM, 120W+ TGP class. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, 3–5h gaming unplugged; longer light use",
       "Charging · 280W–330W dedicated adapter",
@@ -2243,17 +2343,19 @@ export const PRODUCTS = [
       "cooling": "High-volume dual fans, large intake, rear + side exhaust",
       "body": "Aluminium lid, reinforced base, 2.2–2.7kg",
       "notes": "MUX switch / Advanced Optimus; GPU TGP clearly stated; dual-channel RAM."
-    }
+    },
+    "imageUrl": "/laptops/gaming.jpg",
+    "imageAlt": "hashTAG Blaze Pro 17 · 051 — Gaming / performance laptop"
   },
   {
     "id": "guide-052",
     "guideNumber": 52,
-    "name": "#PLAY-052",
+    "name": "hashTAG Blaze Core 17 · 052",
     "use": "Gaming / performance",
     "title": "Gaming and high-performance workloads",
     "screen": "17-inch 2560×1600 Mini-LED, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "16GB DDR5-5600 dual-channel, upgradeable",
     "ramGb": 16,
     "storage": "1TB PCIe 4.0 + second M.2 slot",
@@ -2262,13 +2364,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 12–16-core gaming CPU",
     "gpu": "Dedicated GPU, 8GB VRAM, 100W+ TGP class",
     "graphicsType": "dedicated",
-    "price": 119999,
+    "price": 113990,
     "badge": "Gaming",
     "categories": [
       "gaming"
     ],
     "accent": "#b9f66a",
-    "blurb": "Gaming and high-performance workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Gaming and high-performance workloads. Configured with 16GB DDR5-5600 dual-channel, upgradeable, 1TB PCIe 4.0 + second M.2 slot, Current-gen 12–16-core gaming CPU and Dedicated GPU, 8GB VRAM, 100W+ TGP class. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 90Wh, 3–5h gaming unplugged; longer light use",
       "Charging · 230W–280W dedicated adapter; USB-C PD fallback",
@@ -2287,17 +2389,19 @@ export const PRODUCTS = [
       "cooling": "High-volume dual fans, large intake, rear + side exhaust",
       "body": "Metal chassis, sturdy hinge, 2.4–3.0kg",
       "notes": "MUX switch / Advanced Optimus; GPU TGP clearly stated; dual-channel RAM."
-    }
+    },
+    "imageUrl": "/laptops/gaming.jpg",
+    "imageAlt": "hashTAG Blaze Core 17 · 052 — Gaming / performance laptop"
   },
   {
     "id": "guide-053",
     "guideNumber": 53,
-    "name": "#PLAY-053",
+    "name": "hashTAG Blaze Ultra 17 · 053",
     "use": "Gaming / performance",
     "title": "Gaming and high-performance workloads",
     "screen": "17-inch 2560×1600 Mini-LED, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "32GB DDR5-6400/7200 where supported",
     "ramGb": 32,
     "storage": "1TB PCIe 4.0 + second M.2 slot",
@@ -2306,13 +2410,13 @@ export const PRODUCTS = [
     "cpu": "High-clock 8-core CPU with strong sustained power",
     "gpu": "Dedicated GPU, 16GB VRAM, high-TGP class",
     "graphicsType": "dedicated",
-    "price": 149999,
+    "price": 153990,
     "badge": "Gaming",
     "categories": [
       "gaming"
     ],
     "accent": "#82e1d0",
-    "blurb": "Gaming and high-performance workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Gaming and high-performance workloads. Configured with 32GB DDR5-6400/7200 where supported, 1TB PCIe 4.0 + second M.2 slot, High-clock 8-core CPU with strong sustained power and Dedicated GPU, 16GB VRAM, high-TGP class. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 3–5h gaming unplugged; longer light use",
       "Charging · 240W+ adapter matched to GPU power",
@@ -2331,17 +2435,19 @@ export const PRODUCTS = [
       "cooling": "High-volume dual fans, large intake, rear + side exhaust",
       "body": "Rigid performance chassis, 2.5–3.2kg",
       "notes": "MUX switch / Advanced Optimus; GPU TGP clearly stated; dual-channel RAM."
-    }
+    },
+    "imageUrl": "/laptops/gaming.jpg",
+    "imageAlt": "hashTAG Blaze Ultra 17 · 053 — Gaming / performance laptop"
   },
   {
     "id": "guide-054",
     "guideNumber": 54,
-    "name": "#PLAY-054",
+    "name": "hashTAG Blaze Pro 17 · 054",
     "use": "Gaming / performance",
     "title": "Gaming and high-performance workloads",
     "screen": "17-inch 2560×1600 Mini-LED, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "32GB DDR5-5600/6400 dual-channel",
     "ramGb": 32,
     "storage": "1TB PCIe 4.0 + second M.2 slot",
@@ -2350,13 +2456,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 8-core high-performance CPU",
     "gpu": "Dedicated GPU, 12GB VRAM, 120W+ TGP class",
     "graphicsType": "dedicated",
-    "price": 134999,
+    "price": 133990,
     "badge": "Gaming",
     "categories": [
       "gaming"
     ],
     "accent": "#a895ff",
-    "blurb": "Gaming and high-performance workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Gaming and high-performance workloads. Configured with 32GB DDR5-5600/6400 dual-channel, 1TB PCIe 4.0 + second M.2 slot, Current-gen 8-core high-performance CPU and Dedicated GPU, 12GB VRAM, 120W+ TGP class. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, 3–5h gaming unplugged; longer light use",
       "Charging · 280W–330W dedicated adapter",
@@ -2375,17 +2481,19 @@ export const PRODUCTS = [
       "cooling": "High-volume dual fans, large intake, rear + side exhaust",
       "body": "Aluminium lid, reinforced base, 2.2–2.7kg",
       "notes": "MUX switch / Advanced Optimus; GPU TGP clearly stated; dual-channel RAM."
-    }
+    },
+    "imageUrl": "/laptops/gaming.jpg",
+    "imageAlt": "hashTAG Blaze Pro 17 · 054 — Gaming / performance laptop"
   },
   {
     "id": "guide-055",
     "guideNumber": 55,
-    "name": "#PLAY-055",
+    "name": "hashTAG Blaze Core 17 · 055",
     "use": "Gaming / performance",
     "title": "Gaming and high-performance workloads",
     "screen": "17-inch 2560×1600 Mini-LED, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "16GB DDR5-5600 dual-channel, upgradeable",
     "ramGb": 16,
     "storage": "1TB PCIe 4.0 + second M.2 slot",
@@ -2394,13 +2502,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 12–16-core gaming CPU",
     "gpu": "Dedicated GPU, 8GB VRAM, 100W+ TGP class",
     "graphicsType": "dedicated",
-    "price": 119999,
+    "price": 113990,
     "badge": "Gaming",
     "categories": [
       "gaming"
     ],
     "accent": "#ffad8e",
-    "blurb": "Gaming and high-performance workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Gaming and high-performance workloads. Configured with 16GB DDR5-5600 dual-channel, upgradeable, 1TB PCIe 4.0 + second M.2 slot, Current-gen 12–16-core gaming CPU and Dedicated GPU, 8GB VRAM, 100W+ TGP class. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 90Wh, 3–5h gaming unplugged; longer light use",
       "Charging · 230W–280W dedicated adapter; USB-C PD fallback",
@@ -2419,17 +2527,19 @@ export const PRODUCTS = [
       "cooling": "High-volume dual fans, large intake, rear + side exhaust",
       "body": "Metal chassis, sturdy hinge, 2.4–3.0kg",
       "notes": "MUX switch / Advanced Optimus; GPU TGP clearly stated; dual-channel RAM."
-    }
+    },
+    "imageUrl": "/laptops/gaming.jpg",
+    "imageAlt": "hashTAG Blaze Core 17 · 055 — Gaming / performance laptop"
   },
   {
     "id": "guide-056",
     "guideNumber": 56,
-    "name": "#PLAY-056",
+    "name": "hashTAG Blaze Ultra 17 · 056",
     "use": "Gaming / performance",
     "title": "Gaming and high-performance workloads",
     "screen": "17-inch 2560×1600 Mini-LED, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "32GB DDR5-6400/7200 where supported",
     "ramGb": 32,
     "storage": "1TB PCIe 4.0 + second M.2 slot",
@@ -2438,13 +2548,13 @@ export const PRODUCTS = [
     "cpu": "High-clock 8-core CPU with strong sustained power",
     "gpu": "Dedicated GPU, 16GB VRAM, high-TGP class",
     "graphicsType": "dedicated",
-    "price": 149999,
+    "price": 153990,
     "badge": "Gaming",
     "categories": [
       "gaming"
     ],
     "accent": "#b9f66a",
-    "blurb": "Gaming and high-performance workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Gaming and high-performance workloads. Configured with 32GB DDR5-6400/7200 where supported, 1TB PCIe 4.0 + second M.2 slot, High-clock 8-core CPU with strong sustained power and Dedicated GPU, 16GB VRAM, high-TGP class. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 3–5h gaming unplugged; longer light use",
       "Charging · 240W+ adapter matched to GPU power",
@@ -2463,17 +2573,19 @@ export const PRODUCTS = [
       "cooling": "High-volume dual fans, large intake, rear + side exhaust",
       "body": "Rigid performance chassis, 2.5–3.2kg",
       "notes": "MUX switch / Advanced Optimus; GPU TGP clearly stated; dual-channel RAM."
-    }
+    },
+    "imageUrl": "/laptops/gaming.jpg",
+    "imageAlt": "hashTAG Blaze Ultra 17 · 056 — Gaming / performance laptop"
   },
   {
     "id": "guide-057",
     "guideNumber": 57,
-    "name": "#PLAY-057",
+    "name": "hashTAG Blaze Pro 17 · 057",
     "use": "Gaming / performance",
     "title": "Gaming and high-performance workloads",
     "screen": "17-inch 2560×1600 Mini-LED, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "32GB DDR5-5600/6400 dual-channel",
     "ramGb": 32,
     "storage": "1TB PCIe 4.0 + second M.2 slot",
@@ -2482,13 +2594,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 8-core high-performance CPU",
     "gpu": "Dedicated GPU, 12GB VRAM, 120W+ TGP class",
     "graphicsType": "dedicated",
-    "price": 134999,
+    "price": 133990,
     "badge": "Gaming",
     "categories": [
       "gaming"
     ],
     "accent": "#82e1d0",
-    "blurb": "Gaming and high-performance workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Gaming and high-performance workloads. Configured with 32GB DDR5-5600/6400 dual-channel, 1TB PCIe 4.0 + second M.2 slot, Current-gen 8-core high-performance CPU and Dedicated GPU, 12GB VRAM, 120W+ TGP class. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, 3–5h gaming unplugged; longer light use",
       "Charging · 280W–330W dedicated adapter",
@@ -2507,17 +2619,19 @@ export const PRODUCTS = [
       "cooling": "High-volume dual fans, large intake, rear + side exhaust",
       "body": "Aluminium lid, reinforced base, 2.2–2.7kg",
       "notes": "MUX switch / Advanced Optimus; GPU TGP clearly stated; dual-channel RAM."
-    }
+    },
+    "imageUrl": "/laptops/gaming.jpg",
+    "imageAlt": "hashTAG Blaze Pro 17 · 057 — Gaming / performance laptop"
   },
   {
     "id": "guide-058",
     "guideNumber": 58,
-    "name": "#PLAY-058",
+    "name": "hashTAG Blaze Core 17 · 058",
     "use": "Gaming / performance",
     "title": "Gaming and high-performance workloads",
     "screen": "17-inch 2560×1600 Mini-LED, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "16GB DDR5-5600 dual-channel, upgradeable",
     "ramGb": 16,
     "storage": "1TB PCIe 4.0 + second M.2 slot",
@@ -2526,13 +2640,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 12–16-core gaming CPU",
     "gpu": "Dedicated GPU, 8GB VRAM, 100W+ TGP class",
     "graphicsType": "dedicated",
-    "price": 119999,
+    "price": 113990,
     "badge": "Gaming",
     "categories": [
       "gaming"
     ],
     "accent": "#a895ff",
-    "blurb": "Gaming and high-performance workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Gaming and high-performance workloads. Configured with 16GB DDR5-5600 dual-channel, upgradeable, 1TB PCIe 4.0 + second M.2 slot, Current-gen 12–16-core gaming CPU and Dedicated GPU, 8GB VRAM, 100W+ TGP class. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 90Wh, 3–5h gaming unplugged; longer light use",
       "Charging · 230W–280W dedicated adapter; USB-C PD fallback",
@@ -2551,17 +2665,19 @@ export const PRODUCTS = [
       "cooling": "High-volume dual fans, large intake, rear + side exhaust",
       "body": "Metal chassis, sturdy hinge, 2.4–3.0kg",
       "notes": "MUX switch / Advanced Optimus; GPU TGP clearly stated; dual-channel RAM."
-    }
+    },
+    "imageUrl": "/laptops/gaming.jpg",
+    "imageAlt": "hashTAG Blaze Core 17 · 058 — Gaming / performance laptop"
   },
   {
     "id": "guide-059",
     "guideNumber": 59,
-    "name": "#PLAY-059",
+    "name": "hashTAG Blaze Ultra 17 · 059",
     "use": "Gaming / performance",
     "title": "Gaming and high-performance workloads",
     "screen": "17-inch 2560×1600 Mini-LED, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "32GB DDR5-6400/7200 where supported",
     "ramGb": 32,
     "storage": "1TB PCIe 4.0 + second M.2 slot",
@@ -2570,13 +2686,13 @@ export const PRODUCTS = [
     "cpu": "High-clock 8-core CPU with strong sustained power",
     "gpu": "Dedicated GPU, 16GB VRAM, high-TGP class",
     "graphicsType": "dedicated",
-    "price": 149999,
+    "price": 153990,
     "badge": "Gaming",
     "categories": [
       "gaming"
     ],
     "accent": "#ffad8e",
-    "blurb": "Gaming and high-performance workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Gaming and high-performance workloads. Configured with 32GB DDR5-6400/7200 where supported, 1TB PCIe 4.0 + second M.2 slot, High-clock 8-core CPU with strong sustained power and Dedicated GPU, 16GB VRAM, high-TGP class. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 3–5h gaming unplugged; longer light use",
       "Charging · 240W+ adapter matched to GPU power",
@@ -2595,17 +2711,19 @@ export const PRODUCTS = [
       "cooling": "High-volume dual fans, large intake, rear + side exhaust",
       "body": "Rigid performance chassis, 2.5–3.2kg",
       "notes": "MUX switch / Advanced Optimus; GPU TGP clearly stated; dual-channel RAM."
-    }
+    },
+    "imageUrl": "/laptops/gaming.jpg",
+    "imageAlt": "hashTAG Blaze Ultra 17 · 059 — Gaming / performance laptop"
   },
   {
     "id": "guide-060",
     "guideNumber": 60,
-    "name": "#PLAY-060",
+    "name": "hashTAG Blaze Pro 17 · 060",
     "use": "Gaming / performance",
     "title": "Gaming and high-performance workloads",
     "screen": "17-inch 2560×1600 Mini-LED, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "32GB DDR5-5600/6400 dual-channel",
     "ramGb": 32,
     "storage": "1TB PCIe 4.0 + second M.2 slot",
@@ -2614,13 +2732,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 8-core high-performance CPU",
     "gpu": "Dedicated GPU, 12GB VRAM, 120W+ TGP class",
     "graphicsType": "dedicated",
-    "price": 134999,
+    "price": 133990,
     "badge": "Gaming",
     "categories": [
       "gaming"
     ],
     "accent": "#b9f66a",
-    "blurb": "Gaming and high-performance workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Gaming and high-performance workloads. Configured with 32GB DDR5-5600/6400 dual-channel, 1TB PCIe 4.0 + second M.2 slot, Current-gen 8-core high-performance CPU and Dedicated GPU, 12GB VRAM, 120W+ TGP class. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, 3–5h gaming unplugged; longer light use",
       "Charging · 280W–330W dedicated adapter",
@@ -2639,17 +2757,19 @@ export const PRODUCTS = [
       "cooling": "High-volume dual fans, large intake, rear + side exhaust",
       "body": "Aluminium lid, reinforced base, 2.2–2.7kg",
       "notes": "MUX switch / Advanced Optimus; GPU TGP clearly stated; dual-channel RAM."
-    }
+    },
+    "imageUrl": "/laptops/gaming.jpg",
+    "imageAlt": "hashTAG Blaze Pro 17 · 060 — Gaming / performance laptop"
   },
   {
     "id": "guide-061",
     "guideNumber": 61,
-    "name": "#FORM-061",
+    "name": "hashTAG CADStation 16 · 061",
     "use": "Engineering / CAD / 3D",
     "title": "Engineering, CAD and 3D workloads",
     "screen": "16-inch 2560×1600 IPS, 120Hz, 100% sRGB",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB ECC memory only if workstation platform supports it",
     "ramGb": 64,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -2658,13 +2778,13 @@ export const PRODUCTS = [
     "cpu": "Workstation-class 16-core CPU",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 169999,
+    "price": 201990,
     "badge": "Engineering",
     "categories": [
       "engineering"
     ],
     "accent": "#82e1d0",
-    "blurb": "Engineering, CAD and 3D workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Engineering, CAD and 3D workloads. Configured with 64GB ECC memory only if workstation platform supports it, 1TB PCIe 4.0 NVMe SSD, Workstation-class 16-core CPU and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 90Wh, 5–8h light use",
       "Charging · 140W USB-C PD 3.1 plus high-power adapter for GPU load",
@@ -2683,17 +2803,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, vapor chamber, separate GPU thermal path",
       "body": "Rigid aluminium chassis, 2.1–2.7kg",
       "notes": "Check application-certified GPU drivers, sustained wattage and upgradeable memory."
-    }
+    },
+    "imageUrl": "/laptops/engineering.jpg",
+    "imageAlt": "hashTAG CADStation 16 · 061 — Engineering / CAD / 3D laptop"
   },
   {
     "id": "guide-062",
     "guideNumber": 62,
-    "name": "#FORM-062",
+    "name": "hashTAG CAD OLED 16 · 062",
     "use": "Engineering / CAD / 3D",
     "title": "Engineering, CAD and 3D workloads",
     "screen": "16-inch 3.2K OLED, 120Hz, 100% DCI-P3",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB ECC memory only if workstation platform supports it",
     "ramGb": 64,
     "storage": "2TB PCIe 4.0 NVMe SSD",
@@ -2702,13 +2824,13 @@ export const PRODUCTS = [
     "cpu": "High-performance 12–16-core CPU",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 184999,
+    "price": 182990,
     "badge": "Engineering",
     "categories": [
       "engineering"
     ],
     "accent": "#a895ff",
-    "blurb": "Engineering, CAD and 3D workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Engineering, CAD and 3D workloads. Configured with 64GB ECC memory only if workstation platform supports it, 2TB PCIe 4.0 NVMe SSD, High-performance 12–16-core CPU and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, 5–8h light use",
       "Charging · 140W USB-C PD 3.1 plus high-power adapter for GPU load",
@@ -2727,17 +2849,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, four exhausts, large heat sink",
       "body": "MIL-STD-tested metal chassis, 2.0–2.5kg",
       "notes": "Check application-certified GPU drivers, sustained wattage and upgradeable memory."
-    }
+    },
+    "imageUrl": "/laptops/engineering.jpg",
+    "imageAlt": "hashTAG CAD OLED 16 · 062 — Engineering / CAD / 3D laptop"
   },
   {
     "id": "guide-063",
     "guideNumber": 63,
-    "name": "#FORM-063",
+    "name": "hashTAG CAD Max 16 · 063",
     "use": "Engineering / CAD / 3D",
     "title": "Engineering, CAD and 3D workloads",
     "screen": "16-inch 4K IPS/OLED, factory calibrated",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB ECC memory only if workstation platform supports it",
     "ramGb": 64,
     "storage": "2TB PCIe 5.0 NVMe SSD with thermal spreader",
@@ -2746,13 +2870,13 @@ export const PRODUCTS = [
     "cpu": "High-clock 8–12-core CPU with strong sustained cooling",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 194999,
+    "price": 191990,
     "badge": "Engineering",
     "categories": [
       "engineering"
     ],
     "accent": "#ffad8e",
-    "blurb": "Engineering, CAD and 3D workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Engineering, CAD and 3D workloads. Configured with 64GB ECC memory only if workstation platform supports it, 2TB PCIe 5.0 NVMe SSD with thermal spreader, High-clock 8–12-core CPU with strong sustained cooling and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 5–8h light use",
       "Charging · 140W USB-C PD 3.1 plus high-power adapter for GPU load",
@@ -2771,17 +2895,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, multiple heat pipes, dust-cleaning access",
       "body": "Magnesium-alloy workstation chassis, 1.9–2.4kg",
       "notes": "Check application-certified GPU drivers, sustained wattage and upgradeable memory."
-    }
+    },
+    "imageUrl": "/laptops/engineering.jpg",
+    "imageAlt": "hashTAG CAD Max 16 · 063 — Engineering / CAD / 3D laptop"
   },
   {
     "id": "guide-064",
     "guideNumber": 64,
-    "name": "#FORM-064",
+    "name": "hashTAG CADStation 16 · 064",
     "use": "Engineering / CAD / 3D",
     "title": "Engineering, CAD and 3D workloads",
     "screen": "16-inch 2560×1600 IPS, 120Hz, 100% sRGB",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB ECC memory only if workstation platform supports it",
     "ramGb": 64,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -2790,13 +2916,13 @@ export const PRODUCTS = [
     "cpu": "Workstation-class 16-core CPU",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 169999,
+    "price": 201990,
     "badge": "Engineering",
     "categories": [
       "engineering"
     ],
     "accent": "#b9f66a",
-    "blurb": "Engineering, CAD and 3D workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Engineering, CAD and 3D workloads. Configured with 64GB ECC memory only if workstation platform supports it, 1TB PCIe 4.0 NVMe SSD, Workstation-class 16-core CPU and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 90Wh, 5–8h light use",
       "Charging · 140W USB-C PD 3.1 plus high-power adapter for GPU load",
@@ -2815,17 +2941,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, vapor chamber, separate GPU thermal path",
       "body": "Rigid aluminium chassis, 2.1–2.7kg",
       "notes": "Check application-certified GPU drivers, sustained wattage and upgradeable memory."
-    }
+    },
+    "imageUrl": "/laptops/engineering.jpg",
+    "imageAlt": "hashTAG CADStation 16 · 064 — Engineering / CAD / 3D laptop"
   },
   {
     "id": "guide-065",
     "guideNumber": 65,
-    "name": "#FORM-065",
+    "name": "hashTAG CAD OLED 16 · 065",
     "use": "Engineering / CAD / 3D",
     "title": "Engineering, CAD and 3D workloads",
     "screen": "16-inch 3.2K OLED, 120Hz, 100% DCI-P3",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB ECC memory only if workstation platform supports it",
     "ramGb": 64,
     "storage": "2TB PCIe 4.0 NVMe SSD",
@@ -2834,13 +2962,13 @@ export const PRODUCTS = [
     "cpu": "High-performance 12–16-core CPU",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 184999,
+    "price": 182990,
     "badge": "Engineering",
     "categories": [
       "engineering"
     ],
     "accent": "#82e1d0",
-    "blurb": "Engineering, CAD and 3D workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Engineering, CAD and 3D workloads. Configured with 64GB ECC memory only if workstation platform supports it, 2TB PCIe 4.0 NVMe SSD, High-performance 12–16-core CPU and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, 5–8h light use",
       "Charging · 140W USB-C PD 3.1 plus high-power adapter for GPU load",
@@ -2859,17 +2987,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, four exhausts, large heat sink",
       "body": "MIL-STD-tested metal chassis, 2.0–2.5kg",
       "notes": "Check application-certified GPU drivers, sustained wattage and upgradeable memory."
-    }
+    },
+    "imageUrl": "/laptops/engineering.jpg",
+    "imageAlt": "hashTAG CAD OLED 16 · 065 — Engineering / CAD / 3D laptop"
   },
   {
     "id": "guide-066",
     "guideNumber": 66,
-    "name": "#FORM-066",
+    "name": "hashTAG CAD Max 16 · 066",
     "use": "Engineering / CAD / 3D",
     "title": "Engineering, CAD and 3D workloads",
     "screen": "16-inch 4K IPS/OLED, factory calibrated",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB ECC memory only if workstation platform supports it",
     "ramGb": 64,
     "storage": "2TB PCIe 5.0 NVMe SSD with thermal spreader",
@@ -2878,13 +3008,13 @@ export const PRODUCTS = [
     "cpu": "High-clock 8–12-core CPU with strong sustained cooling",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 194999,
+    "price": 191990,
     "badge": "Engineering",
     "categories": [
       "engineering"
     ],
     "accent": "#a895ff",
-    "blurb": "Engineering, CAD and 3D workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Engineering, CAD and 3D workloads. Configured with 64GB ECC memory only if workstation platform supports it, 2TB PCIe 5.0 NVMe SSD with thermal spreader, High-clock 8–12-core CPU with strong sustained cooling and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 5–8h light use",
       "Charging · 140W USB-C PD 3.1 plus high-power adapter for GPU load",
@@ -2903,17 +3033,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, multiple heat pipes, dust-cleaning access",
       "body": "Magnesium-alloy workstation chassis, 1.9–2.4kg",
       "notes": "Check application-certified GPU drivers, sustained wattage and upgradeable memory."
-    }
+    },
+    "imageUrl": "/laptops/engineering.jpg",
+    "imageAlt": "hashTAG CAD Max 16 · 066 — Engineering / CAD / 3D laptop"
   },
   {
     "id": "guide-067",
     "guideNumber": 67,
-    "name": "#FORM-067",
+    "name": "hashTAG CADStation 16 · 067",
     "use": "Engineering / CAD / 3D",
     "title": "Engineering, CAD and 3D workloads",
     "screen": "16-inch 2560×1600 IPS, 120Hz, 100% sRGB",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB ECC memory only if workstation platform supports it",
     "ramGb": 64,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -2922,13 +3054,13 @@ export const PRODUCTS = [
     "cpu": "Workstation-class 16-core CPU",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 169999,
+    "price": 201990,
     "badge": "Engineering",
     "categories": [
       "engineering"
     ],
     "accent": "#ffad8e",
-    "blurb": "Engineering, CAD and 3D workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Engineering, CAD and 3D workloads. Configured with 64GB ECC memory only if workstation platform supports it, 1TB PCIe 4.0 NVMe SSD, Workstation-class 16-core CPU and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 90Wh, 5–8h light use",
       "Charging · 140W USB-C PD 3.1 plus high-power adapter for GPU load",
@@ -2947,17 +3079,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, vapor chamber, separate GPU thermal path",
       "body": "Rigid aluminium chassis, 2.1–2.7kg",
       "notes": "Check application-certified GPU drivers, sustained wattage and upgradeable memory."
-    }
+    },
+    "imageUrl": "/laptops/engineering.jpg",
+    "imageAlt": "hashTAG CADStation 16 · 067 — Engineering / CAD / 3D laptop"
   },
   {
     "id": "guide-068",
     "guideNumber": 68,
-    "name": "#FORM-068",
+    "name": "hashTAG CAD OLED 16 · 068",
     "use": "Engineering / CAD / 3D",
     "title": "Engineering, CAD and 3D workloads",
     "screen": "16-inch 3.2K OLED, 120Hz, 100% DCI-P3",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB ECC memory only if workstation platform supports it",
     "ramGb": 64,
     "storage": "2TB PCIe 4.0 NVMe SSD",
@@ -2966,13 +3100,13 @@ export const PRODUCTS = [
     "cpu": "High-performance 12–16-core CPU",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 184999,
+    "price": 182990,
     "badge": "Engineering",
     "categories": [
       "engineering"
     ],
     "accent": "#b9f66a",
-    "blurb": "Engineering, CAD and 3D workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Engineering, CAD and 3D workloads. Configured with 64GB ECC memory only if workstation platform supports it, 2TB PCIe 4.0 NVMe SSD, High-performance 12–16-core CPU and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, 5–8h light use",
       "Charging · 140W USB-C PD 3.1 plus high-power adapter for GPU load",
@@ -2991,17 +3125,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, four exhausts, large heat sink",
       "body": "MIL-STD-tested metal chassis, 2.0–2.5kg",
       "notes": "Check application-certified GPU drivers, sustained wattage and upgradeable memory."
-    }
+    },
+    "imageUrl": "/laptops/engineering.jpg",
+    "imageAlt": "hashTAG CAD OLED 16 · 068 — Engineering / CAD / 3D laptop"
   },
   {
     "id": "guide-069",
     "guideNumber": 69,
-    "name": "#FORM-069",
+    "name": "hashTAG CAD Max 16 · 069",
     "use": "Engineering / CAD / 3D",
     "title": "Engineering, CAD and 3D workloads",
     "screen": "16-inch 4K IPS/OLED, factory calibrated",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB ECC memory only if workstation platform supports it",
     "ramGb": 64,
     "storage": "2TB PCIe 5.0 NVMe SSD with thermal spreader",
@@ -3010,13 +3146,13 @@ export const PRODUCTS = [
     "cpu": "High-clock 8–12-core CPU with strong sustained cooling",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 194999,
+    "price": 191990,
     "badge": "Engineering",
     "categories": [
       "engineering"
     ],
     "accent": "#82e1d0",
-    "blurb": "Engineering, CAD and 3D workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Engineering, CAD and 3D workloads. Configured with 64GB ECC memory only if workstation platform supports it, 2TB PCIe 5.0 NVMe SSD with thermal spreader, High-clock 8–12-core CPU with strong sustained cooling and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 5–8h light use",
       "Charging · 140W USB-C PD 3.1 plus high-power adapter for GPU load",
@@ -3035,17 +3171,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, multiple heat pipes, dust-cleaning access",
       "body": "Magnesium-alloy workstation chassis, 1.9–2.4kg",
       "notes": "Check application-certified GPU drivers, sustained wattage and upgradeable memory."
-    }
+    },
+    "imageUrl": "/laptops/engineering.jpg",
+    "imageAlt": "hashTAG CAD Max 16 · 069 — Engineering / CAD / 3D laptop"
   },
   {
     "id": "guide-070",
     "guideNumber": 70,
-    "name": "#FORM-070",
+    "name": "hashTAG CADStation 16 · 070",
     "use": "Engineering / CAD / 3D",
     "title": "Engineering, CAD and 3D workloads",
     "screen": "16-inch 2560×1600 IPS, 120Hz, 100% sRGB",
     "screenShort": "16-inch",
-    "screenInches": 16.0,
+    "screenInches": 16,
     "ram": "64GB ECC memory only if workstation platform supports it",
     "ramGb": 64,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -3054,13 +3192,13 @@ export const PRODUCTS = [
     "cpu": "Workstation-class 16-core CPU",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 169999,
+    "price": 201990,
     "badge": "Engineering",
     "categories": [
       "engineering"
     ],
     "accent": "#a895ff",
-    "blurb": "Engineering, CAD and 3D workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Engineering, CAD and 3D workloads. Configured with 64GB ECC memory only if workstation platform supports it, 1TB PCIe 4.0 NVMe SSD, Workstation-class 16-core CPU and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 90Wh, 5–8h light use",
       "Charging · 140W USB-C PD 3.1 plus high-power adapter for GPU load",
@@ -3079,17 +3217,19 @@ export const PRODUCTS = [
       "cooling": "Dual fans, vapor chamber, separate GPU thermal path",
       "body": "Rigid aluminium chassis, 2.1–2.7kg",
       "notes": "Check application-certified GPU drivers, sustained wattage and upgradeable memory."
-    }
+    },
+    "imageUrl": "/laptops/engineering.jpg",
+    "imageAlt": "hashTAG CADStation 16 · 070 — Engineering / CAD / 3D laptop"
   },
   {
     "id": "guide-071",
     "guideNumber": 71,
-    "name": "#GO-071",
+    "name": "hashTAG Roam Air 14 · 071",
     "use": "Long battery / travel",
     "title": "Travel, remote work and portability",
     "screen": "14-inch 1920×1200 low-power IPS, 400 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "16GB LPDDR5X-7500",
     "ramGb": 16,
     "storage": "512GB PCIe 4.0 NVMe SSD",
@@ -3098,13 +3238,13 @@ export const PRODUCTS = [
     "cpu": "Efficient 6–8-core CPU with configurable low-power mode",
     "gpu": "Integrated GPU with efficient video decode",
     "graphicsType": "integrated",
-    "price": 49999,
+    "price": 44990,
     "badge": "Long battery",
     "categories": [
       "travel"
     ],
     "accent": "#ffad8e",
-    "blurb": "Travel, remote work and portability. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Travel, remote work and portability. Configured with 16GB LPDDR5X-7500, 512GB PCIe 4.0 NVMe SSD, Efficient 6–8-core CPU with configurable low-power mode and Integrated GPU with efficient video decode. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, target 11–15h mixed use",
       "Charging · 65W USB-C PD, compact GaN charger",
@@ -3123,12 +3263,14 @@ export const PRODUCTS = [
       "cooling": "Single quiet fan, dual heat pipes",
       "body": "Aluminium unibody, 1.2–1.5kg",
       "notes": "Low-power display; tested battery results matter more than advertised maximum."
-    }
+    },
+    "imageUrl": "/laptops/travel.jpg",
+    "imageAlt": "hashTAG Roam Air 14 · 071 — Long battery / travel laptop"
   },
   {
     "id": "guide-072",
     "guideNumber": 72,
-    "name": "#GO-072",
+    "name": "hashTAG Roam Feather 13 · 072",
     "use": "Long battery / travel",
     "title": "Travel, remote work and portability",
     "screen": "13.5-inch 1920×1280 low-power IPS, 400 nits",
@@ -3142,13 +3284,13 @@ export const PRODUCTS = [
     "cpu": "Efficient 6–8-core CPU with configurable low-power mode",
     "gpu": "Integrated GPU with efficient video decode",
     "graphicsType": "integrated",
-    "price": 59999,
+    "price": 54990,
     "badge": "Long battery",
     "categories": [
       "travel"
     ],
     "accent": "#b9f66a",
-    "blurb": "Travel, remote work and portability. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Travel, remote work and portability. Configured with 24GB LPDDR5X-7500, 1TB PCIe 4.0 NVMe SSD, Efficient 6–8-core CPU with configurable low-power mode and Integrated GPU with efficient video decode. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, target 11–15h mixed use",
       "Charging · 65W USB-C PD, 50% charge target in ~30 min",
@@ -3167,17 +3309,19 @@ export const PRODUCTS = [
       "cooling": "Fanless low-power chassis",
       "body": "Aluminium unibody, 1.2–1.5kg",
       "notes": "Low-power display; tested battery results matter more than advertised maximum."
-    }
+    },
+    "imageUrl": "/laptops/travel.jpg",
+    "imageAlt": "hashTAG Roam Feather 13 · 072 — Long battery / travel laptop"
   },
   {
     "id": "guide-073",
     "guideNumber": 73,
-    "name": "#GO-073",
+    "name": "hashTAG Roam OLED 14 · 073",
     "use": "Long battery / travel",
     "title": "Travel, remote work and portability",
     "screen": "14-inch 2.8K OLED, variable 30–90Hz",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "32GB LPDDR5X-8533",
     "ramGb": 32,
     "storage": "512GB PCIe 4.0 NVMe SSD",
@@ -3186,13 +3330,13 @@ export const PRODUCTS = [
     "cpu": "Efficient 6–8-core CPU with configurable low-power mode",
     "gpu": "Integrated GPU with efficient video decode",
     "graphicsType": "integrated",
-    "price": 69999,
+    "price": 67990,
     "badge": "Long battery",
     "categories": [
       "travel"
     ],
     "accent": "#82e1d0",
-    "blurb": "Travel, remote work and portability. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Travel, remote work and portability. Configured with 32GB LPDDR5X-8533, 512GB PCIe 4.0 NVMe SSD, Efficient 6–8-core CPU with configurable low-power mode and Integrated GPU with efficient video decode. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, target 11–15h mixed use",
       "Charging · 100W USB-C PD 3.1",
@@ -3211,17 +3355,19 @@ export const PRODUCTS = [
       "cooling": "Single fan with broad rear exhaust",
       "body": "Aluminium unibody, 1.2–1.5kg",
       "notes": "Low-power display; tested battery results matter more than advertised maximum."
-    }
+    },
+    "imageUrl": "/laptops/travel.jpg",
+    "imageAlt": "hashTAG Roam OLED 14 · 073 — Long battery / travel laptop"
   },
   {
     "id": "guide-074",
     "guideNumber": 74,
-    "name": "#GO-074",
+    "name": "hashTAG Roam Air 14 · 074",
     "use": "Long battery / travel",
     "title": "Travel, remote work and portability",
     "screen": "14-inch 1920×1200 low-power IPS, 400 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "16GB LPDDR5X-7500",
     "ramGb": 16,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -3230,13 +3376,13 @@ export const PRODUCTS = [
     "cpu": "Efficient 6–8-core CPU with configurable low-power mode",
     "gpu": "Integrated GPU with efficient video decode",
     "graphicsType": "integrated",
-    "price": 54999,
+    "price": 46990,
     "badge": "Long battery",
     "categories": [
       "travel"
     ],
     "accent": "#a895ff",
-    "blurb": "Travel, remote work and portability. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Travel, remote work and portability. Configured with 16GB LPDDR5X-7500, 1TB PCIe 4.0 NVMe SSD, Efficient 6–8-core CPU with configurable low-power mode and Integrated GPU with efficient video decode. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, target 11–15h mixed use",
       "Charging · 65W USB-C PD, compact GaN charger",
@@ -3255,12 +3401,14 @@ export const PRODUCTS = [
       "cooling": "Single quiet fan, dual heat pipes",
       "body": "Aluminium unibody, 1.2–1.5kg",
       "notes": "Low-power display; tested battery results matter more than advertised maximum."
-    }
+    },
+    "imageUrl": "/laptops/travel.jpg",
+    "imageAlt": "hashTAG Roam Air 14 · 074 — Long battery / travel laptop"
   },
   {
     "id": "guide-075",
     "guideNumber": 75,
-    "name": "#GO-075",
+    "name": "hashTAG Roam Feather 13 · 075",
     "use": "Long battery / travel",
     "title": "Travel, remote work and portability",
     "screen": "13.5-inch 1920×1280 low-power IPS, 400 nits",
@@ -3274,13 +3422,13 @@ export const PRODUCTS = [
     "cpu": "Efficient 6–8-core CPU with configurable low-power mode",
     "gpu": "Integrated GPU with efficient video decode",
     "graphicsType": "integrated",
-    "price": 54999,
+    "price": 49990,
     "badge": "Long battery",
     "categories": [
       "travel"
     ],
     "accent": "#ffad8e",
-    "blurb": "Travel, remote work and portability. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Travel, remote work and portability. Configured with 24GB LPDDR5X-7500, 512GB PCIe 4.0 NVMe SSD, Efficient 6–8-core CPU with configurable low-power mode and Integrated GPU with efficient video decode. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, target 11–15h mixed use",
       "Charging · 65W USB-C PD, 50% charge target in ~30 min",
@@ -3299,17 +3447,19 @@ export const PRODUCTS = [
       "cooling": "Fanless low-power chassis",
       "body": "Aluminium unibody, 1.2–1.5kg",
       "notes": "Low-power display; tested battery results matter more than advertised maximum."
-    }
+    },
+    "imageUrl": "/laptops/travel.jpg",
+    "imageAlt": "hashTAG Roam Feather 13 · 075 — Long battery / travel laptop"
   },
   {
     "id": "guide-076",
     "guideNumber": 76,
-    "name": "#GO-076",
+    "name": "hashTAG Roam OLED 14 · 076",
     "use": "Long battery / travel",
     "title": "Travel, remote work and portability",
     "screen": "14-inch 2.8K OLED, variable 30–90Hz",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "32GB LPDDR5X-8533",
     "ramGb": 32,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -3318,13 +3468,13 @@ export const PRODUCTS = [
     "cpu": "Efficient 6–8-core CPU with configurable low-power mode",
     "gpu": "Integrated GPU with efficient video decode",
     "graphicsType": "integrated",
-    "price": 69999,
+    "price": 72990,
     "badge": "Long battery",
     "categories": [
       "travel"
     ],
     "accent": "#b9f66a",
-    "blurb": "Travel, remote work and portability. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Travel, remote work and portability. Configured with 32GB LPDDR5X-8533, 1TB PCIe 4.0 NVMe SSD, Efficient 6–8-core CPU with configurable low-power mode and Integrated GPU with efficient video decode. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, target 11–15h mixed use",
       "Charging · 100W USB-C PD 3.1",
@@ -3343,17 +3493,19 @@ export const PRODUCTS = [
       "cooling": "Single fan with broad rear exhaust",
       "body": "Aluminium unibody, 1.2–1.5kg",
       "notes": "Low-power display; tested battery results matter more than advertised maximum."
-    }
+    },
+    "imageUrl": "/laptops/travel.jpg",
+    "imageAlt": "hashTAG Roam OLED 14 · 076 — Long battery / travel laptop"
   },
   {
     "id": "guide-077",
     "guideNumber": 77,
-    "name": "#GO-077",
+    "name": "hashTAG Roam Air 14 · 077",
     "use": "Long battery / travel",
     "title": "Travel, remote work and portability",
     "screen": "14-inch 1920×1200 low-power IPS, 400 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "16GB LPDDR5X-7500",
     "ramGb": 16,
     "storage": "512GB PCIe 4.0 NVMe SSD",
@@ -3362,13 +3514,13 @@ export const PRODUCTS = [
     "cpu": "Efficient 6–8-core CPU with configurable low-power mode",
     "gpu": "Integrated GPU with efficient video decode",
     "graphicsType": "integrated",
-    "price": 49999,
+    "price": 44990,
     "badge": "Long battery",
     "categories": [
       "travel"
     ],
     "accent": "#82e1d0",
-    "blurb": "Travel, remote work and portability. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Travel, remote work and portability. Configured with 16GB LPDDR5X-7500, 512GB PCIe 4.0 NVMe SSD, Efficient 6–8-core CPU with configurable low-power mode and Integrated GPU with efficient video decode. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, target 11–15h mixed use",
       "Charging · 65W USB-C PD, compact GaN charger",
@@ -3387,12 +3539,14 @@ export const PRODUCTS = [
       "cooling": "Single quiet fan, dual heat pipes",
       "body": "Aluminium unibody, 1.2–1.5kg",
       "notes": "Low-power display; tested battery results matter more than advertised maximum."
-    }
+    },
+    "imageUrl": "/laptops/travel.jpg",
+    "imageAlt": "hashTAG Roam Air 14 · 077 — Long battery / travel laptop"
   },
   {
     "id": "guide-078",
     "guideNumber": 78,
-    "name": "#GO-078",
+    "name": "hashTAG Roam Feather 13 · 078",
     "use": "Long battery / travel",
     "title": "Travel, remote work and portability",
     "screen": "13.5-inch 1920×1280 low-power IPS, 400 nits",
@@ -3406,13 +3560,13 @@ export const PRODUCTS = [
     "cpu": "Efficient 6–8-core CPU with configurable low-power mode",
     "gpu": "Integrated GPU with efficient video decode",
     "graphicsType": "integrated",
-    "price": 59999,
+    "price": 54990,
     "badge": "Long battery",
     "categories": [
       "travel"
     ],
     "accent": "#a895ff",
-    "blurb": "Travel, remote work and portability. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Travel, remote work and portability. Configured with 24GB LPDDR5X-7500, 1TB PCIe 4.0 NVMe SSD, Efficient 6–8-core CPU with configurable low-power mode and Integrated GPU with efficient video decode. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, target 11–15h mixed use",
       "Charging · 65W USB-C PD, 50% charge target in ~30 min",
@@ -3431,17 +3585,19 @@ export const PRODUCTS = [
       "cooling": "Fanless low-power chassis",
       "body": "Aluminium unibody, 1.2–1.5kg",
       "notes": "Low-power display; tested battery results matter more than advertised maximum."
-    }
+    },
+    "imageUrl": "/laptops/travel.jpg",
+    "imageAlt": "hashTAG Roam Feather 13 · 078 — Long battery / travel laptop"
   },
   {
     "id": "guide-079",
     "guideNumber": 79,
-    "name": "#GO-079",
+    "name": "hashTAG Roam OLED 14 · 079",
     "use": "Long battery / travel",
     "title": "Travel, remote work and portability",
     "screen": "14-inch 2.8K OLED, variable 30–90Hz",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "32GB LPDDR5X-8533",
     "ramGb": 32,
     "storage": "512GB PCIe 4.0 NVMe SSD",
@@ -3450,13 +3606,13 @@ export const PRODUCTS = [
     "cpu": "Efficient 6–8-core CPU with configurable low-power mode",
     "gpu": "Integrated GPU with efficient video decode",
     "graphicsType": "integrated",
-    "price": 69999,
+    "price": 67990,
     "badge": "Long battery",
     "categories": [
       "travel"
     ],
     "accent": "#ffad8e",
-    "blurb": "Travel, remote work and portability. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Travel, remote work and portability. Configured with 32GB LPDDR5X-8533, 512GB PCIe 4.0 NVMe SSD, Efficient 6–8-core CPU with configurable low-power mode and Integrated GPU with efficient video decode. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, target 11–15h mixed use",
       "Charging · 100W USB-C PD 3.1",
@@ -3475,17 +3631,19 @@ export const PRODUCTS = [
       "cooling": "Single fan with broad rear exhaust",
       "body": "Aluminium unibody, 1.2–1.5kg",
       "notes": "Low-power display; tested battery results matter more than advertised maximum."
-    }
+    },
+    "imageUrl": "/laptops/travel.jpg",
+    "imageAlt": "hashTAG Roam OLED 14 · 079 — Long battery / travel laptop"
   },
   {
     "id": "guide-080",
     "guideNumber": 80,
-    "name": "#GO-080",
+    "name": "hashTAG Roam Air 14 · 080",
     "use": "Long battery / travel",
     "title": "Travel, remote work and portability",
     "screen": "14-inch 1920×1200 low-power IPS, 400 nits",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "16GB LPDDR5X-7500",
     "ramGb": 16,
     "storage": "1TB PCIe 4.0 NVMe SSD",
@@ -3494,13 +3652,13 @@ export const PRODUCTS = [
     "cpu": "Efficient 6–8-core CPU with configurable low-power mode",
     "gpu": "Integrated GPU with efficient video decode",
     "graphicsType": "integrated",
-    "price": 54999,
+    "price": 46990,
     "badge": "Long battery",
     "categories": [
       "travel"
     ],
     "accent": "#b9f66a",
-    "blurb": "Travel, remote work and portability. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Travel, remote work and portability. Configured with 16GB LPDDR5X-7500, 1TB PCIe 4.0 NVMe SSD, Efficient 6–8-core CPU with configurable low-power mode and Integrated GPU with efficient video decode. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, target 11–15h mixed use",
       "Charging · 65W USB-C PD, compact GaN charger",
@@ -3519,17 +3677,19 @@ export const PRODUCTS = [
       "cooling": "Single quiet fan, dual heat pipes",
       "body": "Aluminium unibody, 1.2–1.5kg",
       "notes": "Low-power display; tested battery results matter more than advertised maximum."
-    }
+    },
+    "imageUrl": "/laptops/travel.jpg",
+    "imageAlt": "hashTAG Roam Air 14 · 080 — Long battery / travel laptop"
   },
   {
     "id": "guide-081",
     "guideNumber": 81,
-    "name": "#MATRIX-081",
+    "name": "hashTAG Tensor Max 17 · 081",
     "use": "AI / local machine learning",
     "title": "Local AI and machine-learning workloads",
     "screen": "17-inch 2560×1600 IPS, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "4TB PCIe 4.0 NVMe SSD or dual-drive setup",
@@ -3538,13 +3698,13 @@ export const PRODUCTS = [
     "cpu": "High-end 12–16-core CPU with modern NPU",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 199999,
+    "price": 197990,
     "badge": "AI",
     "categories": [
       "ai"
     ],
     "accent": "#82e1d0",
-    "blurb": "Local AI and machine-learning workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Local AI and machine-learning workloads. Configured with 64GB DDR5-5600/6400 upgradeable, 4TB PCIe 4.0 NVMe SSD or dual-drive setup, High-end 12–16-core CPU with modern NPU and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, 4–7h light use",
       "Charging · 280W–330W dedicated adapter",
@@ -3563,17 +3723,19 @@ export const PRODUCTS = [
       "cooling": "Large dual-fan cooling with high-airflow intake",
       "body": "Rigid aluminium workstation chassis, 2.2–2.8kg",
       "notes": "Prioritise GPU VRAM and software support; NPU TOPS alone does not equal GPU capability."
-    }
+    },
+    "imageUrl": "/laptops/ai.jpg",
+    "imageAlt": "hashTAG Tensor Max 17 · 081 — AI / local machine learning laptop"
   },
   {
     "id": "guide-082",
     "guideNumber": 82,
-    "name": "#MATRIX-082",
+    "name": "hashTAG Tensor Pro 17 · 082",
     "use": "AI / local machine learning",
     "title": "Local AI and machine-learning workloads",
     "screen": "17-inch 2560×1600 IPS, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "32GB DDR5-5600 dual-channel",
     "ramGb": 32,
     "storage": "4TB PCIe 4.0 NVMe SSD or dual-drive setup",
@@ -3582,13 +3744,13 @@ export const PRODUCTS = [
     "cpu": "Workstation-class 16-core CPU",
     "gpu": "Dedicated GPU, 12GB VRAM minimum",
     "graphicsType": "dedicated",
-    "price": 179999,
+    "price": 189990,
     "badge": "AI",
     "categories": [
       "ai"
     ],
     "accent": "#a895ff",
-    "blurb": "Local AI and machine-learning workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Local AI and machine-learning workloads. Configured with 32GB DDR5-5600 dual-channel, 4TB PCIe 4.0 NVMe SSD or dual-drive setup, Workstation-class 16-core CPU and Dedicated GPU, 12GB VRAM minimum. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 90Wh, 4–7h light use",
       "Charging · 230W–280W adapter; USB-C PD fallback",
@@ -3607,17 +3769,19 @@ export const PRODUCTS = [
       "cooling": "Large dual-fan cooling with high-airflow intake",
       "body": "Magnesium-aluminium chassis, 2.0–2.6kg",
       "notes": "Prioritise GPU VRAM and software support; NPU TOPS alone does not equal GPU capability."
-    }
+    },
+    "imageUrl": "/laptops/ai.jpg",
+    "imageAlt": "hashTAG Tensor Pro 17 · 082 — AI / local machine learning laptop"
   },
   {
     "id": "guide-083",
     "guideNumber": 83,
-    "name": "#MATRIX-083",
+    "name": "hashTAG Tensor Unified 17 · 083",
     "use": "AI / local machine learning",
     "title": "Local AI and machine-learning workloads",
     "screen": "17-inch 2560×1600 IPS, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "64GB+ high-bandwidth unified memory where supported",
     "ramGb": 64,
     "storage": "4TB PCIe 4.0 NVMe SSD or dual-drive setup",
@@ -3626,13 +3790,13 @@ export const PRODUCTS = [
     "cpu": "High-performance ARM SoC with unified memory",
     "gpu": "Dedicated GPU, 24GB VRAM class",
     "graphicsType": "dedicated",
-    "price": 224999,
+    "price": 207990,
     "badge": "AI",
     "categories": [
       "ai"
     ],
     "accent": "#ffad8e",
-    "blurb": "Local AI and machine-learning workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Local AI and machine-learning workloads. Configured with 64GB+ high-bandwidth unified memory where supported, 4TB PCIe 4.0 NVMe SSD or dual-drive setup, High-performance ARM SoC with unified memory and Dedicated GPU, 24GB VRAM class. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 4–7h light use",
       "Charging · 240W+ adapter matched to GPU",
@@ -3651,17 +3815,19 @@ export const PRODUCTS = [
       "cooling": "Large dual-fan cooling with high-airflow intake",
       "body": "Performance chassis, 2.5–3.2kg",
       "notes": "Prioritise GPU VRAM and software support; NPU TOPS alone does not equal GPU capability."
-    }
+    },
+    "imageUrl": "/laptops/ai.jpg",
+    "imageAlt": "hashTAG Tensor Unified 17 · 083 — AI / local machine learning laptop"
   },
   {
     "id": "guide-084",
     "guideNumber": 84,
-    "name": "#MATRIX-084",
+    "name": "hashTAG Tensor Max 17 · 084",
     "use": "AI / local machine learning",
     "title": "Local AI and machine-learning workloads",
     "screen": "17-inch 2560×1600 IPS, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "4TB PCIe 4.0 NVMe SSD or dual-drive setup",
@@ -3670,13 +3836,13 @@ export const PRODUCTS = [
     "cpu": "High-end 12–16-core CPU with modern NPU",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 199999,
+    "price": 197990,
     "badge": "AI",
     "categories": [
       "ai"
     ],
     "accent": "#b9f66a",
-    "blurb": "Local AI and machine-learning workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Local AI and machine-learning workloads. Configured with 64GB DDR5-5600/6400 upgradeable, 4TB PCIe 4.0 NVMe SSD or dual-drive setup, High-end 12–16-core CPU with modern NPU and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, 4–7h light use",
       "Charging · 280W–330W dedicated adapter",
@@ -3695,17 +3861,19 @@ export const PRODUCTS = [
       "cooling": "Large dual-fan cooling with high-airflow intake",
       "body": "Rigid aluminium workstation chassis, 2.2–2.8kg",
       "notes": "Prioritise GPU VRAM and software support; NPU TOPS alone does not equal GPU capability."
-    }
+    },
+    "imageUrl": "/laptops/ai.jpg",
+    "imageAlt": "hashTAG Tensor Max 17 · 084 — AI / local machine learning laptop"
   },
   {
     "id": "guide-085",
     "guideNumber": 85,
-    "name": "#MATRIX-085",
+    "name": "hashTAG Tensor Pro 17 · 085",
     "use": "AI / local machine learning",
     "title": "Local AI and machine-learning workloads",
     "screen": "17-inch 2560×1600 IPS, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "32GB DDR5-5600 dual-channel",
     "ramGb": 32,
     "storage": "4TB PCIe 4.0 NVMe SSD or dual-drive setup",
@@ -3714,13 +3882,13 @@ export const PRODUCTS = [
     "cpu": "Workstation-class 16-core CPU",
     "gpu": "Dedicated GPU, 12GB VRAM minimum",
     "graphicsType": "dedicated",
-    "price": 179999,
+    "price": 189990,
     "badge": "AI",
     "categories": [
       "ai"
     ],
     "accent": "#82e1d0",
-    "blurb": "Local AI and machine-learning workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Local AI and machine-learning workloads. Configured with 32GB DDR5-5600 dual-channel, 4TB PCIe 4.0 NVMe SSD or dual-drive setup, Workstation-class 16-core CPU and Dedicated GPU, 12GB VRAM minimum. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 90Wh, 4–7h light use",
       "Charging · 230W–280W adapter; USB-C PD fallback",
@@ -3739,17 +3907,19 @@ export const PRODUCTS = [
       "cooling": "Large dual-fan cooling with high-airflow intake",
       "body": "Magnesium-aluminium chassis, 2.0–2.6kg",
       "notes": "Prioritise GPU VRAM and software support; NPU TOPS alone does not equal GPU capability."
-    }
+    },
+    "imageUrl": "/laptops/ai.jpg",
+    "imageAlt": "hashTAG Tensor Pro 17 · 085 — AI / local machine learning laptop"
   },
   {
     "id": "guide-086",
     "guideNumber": 86,
-    "name": "#MATRIX-086",
+    "name": "hashTAG Tensor Unified 17 · 086",
     "use": "AI / local machine learning",
     "title": "Local AI and machine-learning workloads",
     "screen": "17-inch 2560×1600 IPS, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "64GB+ high-bandwidth unified memory where supported",
     "ramGb": 64,
     "storage": "4TB PCIe 4.0 NVMe SSD or dual-drive setup",
@@ -3758,13 +3928,13 @@ export const PRODUCTS = [
     "cpu": "High-performance ARM SoC with unified memory",
     "gpu": "Dedicated GPU, 24GB VRAM class",
     "graphicsType": "dedicated",
-    "price": 224999,
+    "price": 207990,
     "badge": "AI",
     "categories": [
       "ai"
     ],
     "accent": "#a895ff",
-    "blurb": "Local AI and machine-learning workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Local AI and machine-learning workloads. Configured with 64GB+ high-bandwidth unified memory where supported, 4TB PCIe 4.0 NVMe SSD or dual-drive setup, High-performance ARM SoC with unified memory and Dedicated GPU, 24GB VRAM class. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 4–7h light use",
       "Charging · 240W+ adapter matched to GPU",
@@ -3783,17 +3953,19 @@ export const PRODUCTS = [
       "cooling": "Large dual-fan cooling with high-airflow intake",
       "body": "Performance chassis, 2.5–3.2kg",
       "notes": "Prioritise GPU VRAM and software support; NPU TOPS alone does not equal GPU capability."
-    }
+    },
+    "imageUrl": "/laptops/ai.jpg",
+    "imageAlt": "hashTAG Tensor Unified 17 · 086 — AI / local machine learning laptop"
   },
   {
     "id": "guide-087",
     "guideNumber": 87,
-    "name": "#MATRIX-087",
+    "name": "hashTAG Tensor Max 17 · 087",
     "use": "AI / local machine learning",
     "title": "Local AI and machine-learning workloads",
     "screen": "17-inch 2560×1600 IPS, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "4TB PCIe 4.0 NVMe SSD or dual-drive setup",
@@ -3802,13 +3974,13 @@ export const PRODUCTS = [
     "cpu": "High-end 12–16-core CPU with modern NPU",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 199999,
+    "price": 197990,
     "badge": "AI",
     "categories": [
       "ai"
     ],
     "accent": "#ffad8e",
-    "blurb": "Local AI and machine-learning workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Local AI and machine-learning workloads. Configured with 64GB DDR5-5600/6400 upgradeable, 4TB PCIe 4.0 NVMe SSD or dual-drive setup, High-end 12–16-core CPU with modern NPU and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, 4–7h light use",
       "Charging · 280W–330W dedicated adapter",
@@ -3827,17 +3999,19 @@ export const PRODUCTS = [
       "cooling": "Large dual-fan cooling with high-airflow intake",
       "body": "Rigid aluminium workstation chassis, 2.2–2.8kg",
       "notes": "Prioritise GPU VRAM and software support; NPU TOPS alone does not equal GPU capability."
-    }
+    },
+    "imageUrl": "/laptops/ai.jpg",
+    "imageAlt": "hashTAG Tensor Max 17 · 087 — AI / local machine learning laptop"
   },
   {
     "id": "guide-088",
     "guideNumber": 88,
-    "name": "#MATRIX-088",
+    "name": "hashTAG Tensor Pro 17 · 088",
     "use": "AI / local machine learning",
     "title": "Local AI and machine-learning workloads",
     "screen": "17-inch 2560×1600 IPS, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "32GB DDR5-5600 dual-channel",
     "ramGb": 32,
     "storage": "4TB PCIe 4.0 NVMe SSD or dual-drive setup",
@@ -3846,13 +4020,13 @@ export const PRODUCTS = [
     "cpu": "Workstation-class 16-core CPU",
     "gpu": "Dedicated GPU, 12GB VRAM minimum",
     "graphicsType": "dedicated",
-    "price": 179999,
+    "price": 189990,
     "badge": "AI",
     "categories": [
       "ai"
     ],
     "accent": "#b9f66a",
-    "blurb": "Local AI and machine-learning workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Local AI and machine-learning workloads. Configured with 32GB DDR5-5600 dual-channel, 4TB PCIe 4.0 NVMe SSD or dual-drive setup, Workstation-class 16-core CPU and Dedicated GPU, 12GB VRAM minimum. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 90Wh, 4–7h light use",
       "Charging · 230W–280W adapter; USB-C PD fallback",
@@ -3871,17 +4045,19 @@ export const PRODUCTS = [
       "cooling": "Large dual-fan cooling with high-airflow intake",
       "body": "Magnesium-aluminium chassis, 2.0–2.6kg",
       "notes": "Prioritise GPU VRAM and software support; NPU TOPS alone does not equal GPU capability."
-    }
+    },
+    "imageUrl": "/laptops/ai.jpg",
+    "imageAlt": "hashTAG Tensor Pro 17 · 088 — AI / local machine learning laptop"
   },
   {
     "id": "guide-089",
     "guideNumber": 89,
-    "name": "#MATRIX-089",
+    "name": "hashTAG Tensor Unified 17 · 089",
     "use": "AI / local machine learning",
     "title": "Local AI and machine-learning workloads",
     "screen": "17-inch 2560×1600 IPS, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "64GB+ high-bandwidth unified memory where supported",
     "ramGb": 64,
     "storage": "4TB PCIe 4.0 NVMe SSD or dual-drive setup",
@@ -3890,13 +4066,13 @@ export const PRODUCTS = [
     "cpu": "High-performance ARM SoC with unified memory",
     "gpu": "Dedicated GPU, 24GB VRAM class",
     "graphicsType": "dedicated",
-    "price": 224999,
+    "price": 207990,
     "badge": "AI",
     "categories": [
       "ai"
     ],
     "accent": "#82e1d0",
-    "blurb": "Local AI and machine-learning workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Local AI and machine-learning workloads. Configured with 64GB+ high-bandwidth unified memory where supported, 4TB PCIe 4.0 NVMe SSD or dual-drive setup, High-performance ARM SoC with unified memory and Dedicated GPU, 24GB VRAM class. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 99Wh, 4–7h light use",
       "Charging · 240W+ adapter matched to GPU",
@@ -3915,17 +4091,19 @@ export const PRODUCTS = [
       "cooling": "Large dual-fan cooling with high-airflow intake",
       "body": "Performance chassis, 2.5–3.2kg",
       "notes": "Prioritise GPU VRAM and software support; NPU TOPS alone does not equal GPU capability."
-    }
+    },
+    "imageUrl": "/laptops/ai.jpg",
+    "imageAlt": "hashTAG Tensor Unified 17 · 089 — AI / local machine learning laptop"
   },
   {
     "id": "guide-090",
     "guideNumber": 90,
-    "name": "#MATRIX-090",
+    "name": "hashTAG Tensor Max 17 · 090",
     "use": "AI / local machine learning",
     "title": "Local AI and machine-learning workloads",
     "screen": "17-inch 2560×1600 IPS, 165Hz",
     "screenShort": "17-inch",
-    "screenInches": 17.0,
+    "screenInches": 17,
     "ram": "64GB DDR5-5600/6400 upgradeable",
     "ramGb": 64,
     "storage": "4TB PCIe 4.0 NVMe SSD or dual-drive setup",
@@ -3934,13 +4112,13 @@ export const PRODUCTS = [
     "cpu": "High-end 12–16-core CPU with modern NPU",
     "gpu": "Dedicated GPU, 16GB VRAM",
     "graphicsType": "dedicated",
-    "price": 199999,
+    "price": 197990,
     "badge": "AI",
     "categories": [
       "ai"
     ],
     "accent": "#a895ff",
-    "blurb": "Local AI and machine-learning workloads. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Local AI and machine-learning workloads. Configured with 64GB DDR5-5600/6400 upgradeable, 4TB PCIe 4.0 NVMe SSD or dual-drive setup, High-end 12–16-core CPU with modern NPU and Dedicated GPU, 16GB VRAM. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 80Wh, 4–7h light use",
       "Charging · 280W–330W dedicated adapter",
@@ -3959,17 +4137,19 @@ export const PRODUCTS = [
       "cooling": "Large dual-fan cooling with high-airflow intake",
       "body": "Rigid aluminium workstation chassis, 2.2–2.8kg",
       "notes": "Prioritise GPU VRAM and software support; NPU TOPS alone does not equal GPU capability."
-    }
+    },
+    "imageUrl": "/laptops/ai.jpg",
+    "imageAlt": "hashTAG Tensor Max 17 · 090 — AI / local machine learning laptop"
   },
   {
     "id": "guide-091",
     "guideNumber": 91,
-    "name": "#FLIP-091",
+    "name": "hashTAG Flex 360 ARM · 091",
     "use": "Premium 2-in-1 / touchscreen",
     "title": "Touchscreen, pen and convertible use",
     "screen": "14-inch 2.8K OLED touch, 120Hz, pen support",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "32GB LPDDR5X-8533",
     "ramGb": 32,
     "storage": "512GB PCIe 4.0 NVMe SSD",
@@ -3978,13 +4158,13 @@ export const PRODUCTS = [
     "cpu": "Modern ARM laptop SoC (verify app compatibility)",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 94999,
+    "price": 77990,
     "badge": "Premium 2-in-1",
     "categories": [
       "convertible"
     ],
     "accent": "#ffad8e",
-    "blurb": "Touchscreen, pen and convertible use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Touchscreen, pen and convertible use. Configured with 32GB LPDDR5X-8533, 512GB PCIe 4.0 NVMe SSD, Modern ARM laptop SoC (verify app compatibility) and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 65Wh, 9–12h mixed use",
       "Charging · 90W USB-C PD",
@@ -4003,12 +4183,14 @@ export const PRODUCTS = [
       "cooling": "Single quiet fan, dual heat pipes",
       "body": "Magnesium-aluminium, reinforced convertible hinge, 1.2–1.5kg",
       "notes": "Active pen support, durable 360° hinge, palm rejection and replaceable pen tips."
-    }
+    },
+    "imageUrl": "/laptops/convertible.jpg",
+    "imageAlt": "hashTAG Flex 360 ARM · 091 — Premium 2-in-1 / touchscreen laptop"
   },
   {
     "id": "guide-092",
     "guideNumber": 92,
-    "name": "#FLIP-092",
+    "name": "hashTAG Flex 360 Pro · 092",
     "use": "Premium 2-in-1 / touchscreen",
     "title": "Touchscreen, pen and convertible use",
     "screen": "13.5-inch 3:2 2256×1504 IPS touch, 120Hz",
@@ -4022,13 +4204,13 @@ export const PRODUCTS = [
     "cpu": "Efficient current-gen 8-core CPU",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 84999,
+    "price": 70990,
     "badge": "Premium 2-in-1",
     "categories": [
       "convertible"
     ],
     "accent": "#b9f66a",
-    "blurb": "Touchscreen, pen and convertible use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Touchscreen, pen and convertible use. Configured with 32GB LPDDR5X-8533, 1TB PCIe 4.0 NVMe SSD, Efficient current-gen 8-core CPU and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 60Wh, 8–11h mixed use",
       "Charging · 90W USB-C PD",
@@ -4047,17 +4229,19 @@ export const PRODUCTS = [
       "cooling": "Dual slim fans, broad rear exhaust",
       "body": "CNC aluminium, 360-degree hinge, 1.3–1.6kg",
       "notes": "Active pen support, durable 360° hinge, palm rejection and replaceable pen tips."
-    }
+    },
+    "imageUrl": "/laptops/convertible.jpg",
+    "imageAlt": "hashTAG Flex 360 Pro · 092 — Premium 2-in-1 / touchscreen laptop"
   },
   {
     "id": "guide-093",
     "guideNumber": 93,
-    "name": "#FLIP-093",
+    "name": "hashTAG Flex OLED 14 · 093",
     "use": "Premium 2-in-1 / touchscreen",
     "title": "Touchscreen, pen and convertible use",
     "screen": "14-inch 2.8K OLED touch, 90Hz, 100% DCI-P3",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "32GB LPDDR5X-8533",
     "ramGb": 32,
     "storage": "1TB PCIe 5.0 NVMe SSD where thermally supported",
@@ -4066,13 +4250,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 10-core low-power CPU",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 99999,
+    "price": 80990,
     "badge": "Premium 2-in-1",
     "categories": [
       "convertible"
     ],
     "accent": "#82e1d0",
-    "blurb": "Touchscreen, pen and convertible use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Touchscreen, pen and convertible use. Configured with 32GB LPDDR5X-8533, 1TB PCIe 5.0 NVMe SSD where thermally supported, Current-gen 10-core low-power CPU and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 70Wh, 9–12h mixed use",
       "Charging · 90W USB-C PD",
@@ -4091,17 +4275,19 @@ export const PRODUCTS = [
       "cooling": "Low-power fanless only where chip cooling permits",
       "body": "Aluminium unibody, glass touchpad, 1.3–1.7kg",
       "notes": "Active pen support, durable 360° hinge, palm rejection and replaceable pen tips."
-    }
+    },
+    "imageUrl": "/laptops/convertible.jpg",
+    "imageAlt": "hashTAG Flex OLED 14 · 093 — Premium 2-in-1 / touchscreen laptop"
   },
   {
     "id": "guide-094",
     "guideNumber": 94,
-    "name": "#FLIP-094",
+    "name": "hashTAG Flex 360 ARM · 094",
     "use": "Premium 2-in-1 / touchscreen",
     "title": "Touchscreen, pen and convertible use",
     "screen": "14-inch 2.8K OLED touch, 120Hz, pen support",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "32GB LPDDR5X-8533",
     "ramGb": 32,
     "storage": "512GB PCIe 4.0 NVMe SSD",
@@ -4110,13 +4296,13 @@ export const PRODUCTS = [
     "cpu": "Modern ARM laptop SoC (verify app compatibility)",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 94999,
+    "price": 77990,
     "badge": "Premium 2-in-1",
     "categories": [
       "convertible"
     ],
     "accent": "#a895ff",
-    "blurb": "Touchscreen, pen and convertible use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Touchscreen, pen and convertible use. Configured with 32GB LPDDR5X-8533, 512GB PCIe 4.0 NVMe SSD, Modern ARM laptop SoC (verify app compatibility) and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 65Wh, 9–12h mixed use",
       "Charging · 90W USB-C PD",
@@ -4135,12 +4321,14 @@ export const PRODUCTS = [
       "cooling": "Single quiet fan, dual heat pipes",
       "body": "Magnesium-aluminium, reinforced convertible hinge, 1.2–1.5kg",
       "notes": "Active pen support, durable 360° hinge, palm rejection and replaceable pen tips."
-    }
+    },
+    "imageUrl": "/laptops/convertible.jpg",
+    "imageAlt": "hashTAG Flex 360 ARM · 094 — Premium 2-in-1 / touchscreen laptop"
   },
   {
     "id": "guide-095",
     "guideNumber": 95,
-    "name": "#FLIP-095",
+    "name": "hashTAG Flex 360 Pro · 095",
     "use": "Premium 2-in-1 / touchscreen",
     "title": "Touchscreen, pen and convertible use",
     "screen": "13.5-inch 3:2 2256×1504 IPS touch, 120Hz",
@@ -4154,13 +4342,13 @@ export const PRODUCTS = [
     "cpu": "Efficient current-gen 8-core CPU",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 84999,
+    "price": 70990,
     "badge": "Premium 2-in-1",
     "categories": [
       "convertible"
     ],
     "accent": "#ffad8e",
-    "blurb": "Touchscreen, pen and convertible use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Touchscreen, pen and convertible use. Configured with 32GB LPDDR5X-8533, 1TB PCIe 4.0 NVMe SSD, Efficient current-gen 8-core CPU and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 60Wh, 8–11h mixed use",
       "Charging · 90W USB-C PD",
@@ -4179,17 +4367,19 @@ export const PRODUCTS = [
       "cooling": "Dual slim fans, broad rear exhaust",
       "body": "CNC aluminium, 360-degree hinge, 1.3–1.6kg",
       "notes": "Active pen support, durable 360° hinge, palm rejection and replaceable pen tips."
-    }
+    },
+    "imageUrl": "/laptops/convertible.jpg",
+    "imageAlt": "hashTAG Flex 360 Pro · 095 — Premium 2-in-1 / touchscreen laptop"
   },
   {
     "id": "guide-096",
     "guideNumber": 96,
-    "name": "#FLIP-096",
+    "name": "hashTAG Flex OLED 14 · 096",
     "use": "Premium 2-in-1 / touchscreen",
     "title": "Touchscreen, pen and convertible use",
     "screen": "14-inch 2.8K OLED touch, 90Hz, 100% DCI-P3",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "32GB LPDDR5X-8533",
     "ramGb": 32,
     "storage": "1TB PCIe 5.0 NVMe SSD where thermally supported",
@@ -4198,13 +4388,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 10-core low-power CPU",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 99999,
+    "price": 80990,
     "badge": "Premium 2-in-1",
     "categories": [
       "convertible"
     ],
     "accent": "#b9f66a",
-    "blurb": "Touchscreen, pen and convertible use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Touchscreen, pen and convertible use. Configured with 32GB LPDDR5X-8533, 1TB PCIe 5.0 NVMe SSD where thermally supported, Current-gen 10-core low-power CPU and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 70Wh, 9–12h mixed use",
       "Charging · 90W USB-C PD",
@@ -4223,17 +4413,19 @@ export const PRODUCTS = [
       "cooling": "Low-power fanless only where chip cooling permits",
       "body": "Aluminium unibody, glass touchpad, 1.3–1.7kg",
       "notes": "Active pen support, durable 360° hinge, palm rejection and replaceable pen tips."
-    }
+    },
+    "imageUrl": "/laptops/convertible.jpg",
+    "imageAlt": "hashTAG Flex OLED 14 · 096 — Premium 2-in-1 / touchscreen laptop"
   },
   {
     "id": "guide-097",
     "guideNumber": 97,
-    "name": "#FLIP-097",
+    "name": "hashTAG Flex 360 ARM · 097",
     "use": "Premium 2-in-1 / touchscreen",
     "title": "Touchscreen, pen and convertible use",
     "screen": "14-inch 2.8K OLED touch, 120Hz, pen support",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "32GB LPDDR5X-8533",
     "ramGb": 32,
     "storage": "512GB PCIe 4.0 NVMe SSD",
@@ -4242,13 +4434,13 @@ export const PRODUCTS = [
     "cpu": "Modern ARM laptop SoC (verify app compatibility)",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 94999,
+    "price": 77990,
     "badge": "Premium 2-in-1",
     "categories": [
       "convertible"
     ],
     "accent": "#82e1d0",
-    "blurb": "Touchscreen, pen and convertible use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Touchscreen, pen and convertible use. Configured with 32GB LPDDR5X-8533, 512GB PCIe 4.0 NVMe SSD, Modern ARM laptop SoC (verify app compatibility) and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 65Wh, 9–12h mixed use",
       "Charging · 90W USB-C PD",
@@ -4267,12 +4459,14 @@ export const PRODUCTS = [
       "cooling": "Single quiet fan, dual heat pipes",
       "body": "Magnesium-aluminium, reinforced convertible hinge, 1.2–1.5kg",
       "notes": "Active pen support, durable 360° hinge, palm rejection and replaceable pen tips."
-    }
+    },
+    "imageUrl": "/laptops/convertible.jpg",
+    "imageAlt": "hashTAG Flex 360 ARM · 097 — Premium 2-in-1 / touchscreen laptop"
   },
   {
     "id": "guide-098",
     "guideNumber": 98,
-    "name": "#FLIP-098",
+    "name": "hashTAG Flex 360 Pro · 098",
     "use": "Premium 2-in-1 / touchscreen",
     "title": "Touchscreen, pen and convertible use",
     "screen": "13.5-inch 3:2 2256×1504 IPS touch, 120Hz",
@@ -4286,13 +4480,13 @@ export const PRODUCTS = [
     "cpu": "Efficient current-gen 8-core CPU",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 84999,
+    "price": 70990,
     "badge": "Premium 2-in-1",
     "categories": [
       "convertible"
     ],
     "accent": "#a895ff",
-    "blurb": "Touchscreen, pen and convertible use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Touchscreen, pen and convertible use. Configured with 32GB LPDDR5X-8533, 1TB PCIe 4.0 NVMe SSD, Efficient current-gen 8-core CPU and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 60Wh, 8–11h mixed use",
       "Charging · 90W USB-C PD",
@@ -4311,17 +4505,19 @@ export const PRODUCTS = [
       "cooling": "Dual slim fans, broad rear exhaust",
       "body": "CNC aluminium, 360-degree hinge, 1.3–1.6kg",
       "notes": "Active pen support, durable 360° hinge, palm rejection and replaceable pen tips."
-    }
+    },
+    "imageUrl": "/laptops/convertible.jpg",
+    "imageAlt": "hashTAG Flex 360 Pro · 098 — Premium 2-in-1 / touchscreen laptop"
   },
   {
     "id": "guide-099",
     "guideNumber": 99,
-    "name": "#FLIP-099",
+    "name": "hashTAG Flex OLED 14 · 099",
     "use": "Premium 2-in-1 / touchscreen",
     "title": "Touchscreen, pen and convertible use",
     "screen": "14-inch 2.8K OLED touch, 90Hz, 100% DCI-P3",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "32GB LPDDR5X-8533",
     "ramGb": 32,
     "storage": "1TB PCIe 5.0 NVMe SSD where thermally supported",
@@ -4330,13 +4526,13 @@ export const PRODUCTS = [
     "cpu": "Current-gen 10-core low-power CPU",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 99999,
+    "price": 80990,
     "badge": "Premium 2-in-1",
     "categories": [
       "convertible"
     ],
     "accent": "#ffad8e",
-    "blurb": "Touchscreen, pen and convertible use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Touchscreen, pen and convertible use. Configured with 32GB LPDDR5X-8533, 1TB PCIe 5.0 NVMe SSD where thermally supported, Current-gen 10-core low-power CPU and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 70Wh, 9–12h mixed use",
       "Charging · 90W USB-C PD",
@@ -4355,17 +4551,19 @@ export const PRODUCTS = [
       "cooling": "Low-power fanless only where chip cooling permits",
       "body": "Aluminium unibody, glass touchpad, 1.3–1.7kg",
       "notes": "Active pen support, durable 360° hinge, palm rejection and replaceable pen tips."
-    }
+    },
+    "imageUrl": "/laptops/convertible.jpg",
+    "imageAlt": "hashTAG Flex OLED 14 · 099 — Premium 2-in-1 / touchscreen laptop"
   },
   {
     "id": "guide-100",
     "guideNumber": 100,
-    "name": "#FLIP-100",
+    "name": "hashTAG Flex 360 ARM · 100",
     "use": "Premium 2-in-1 / touchscreen",
     "title": "Touchscreen, pen and convertible use",
     "screen": "14-inch 2.8K OLED touch, 120Hz, pen support",
     "screenShort": "14-inch",
-    "screenInches": 14.0,
+    "screenInches": 14,
     "ram": "32GB LPDDR5X-8533",
     "ramGb": 32,
     "storage": "512GB PCIe 4.0 NVMe SSD",
@@ -4374,13 +4572,13 @@ export const PRODUCTS = [
     "cpu": "Modern ARM laptop SoC (verify app compatibility)",
     "gpu": "Integrated GPU with media engine",
     "graphicsType": "integrated",
-    "price": 94999,
+    "price": 77990,
     "badge": "Premium 2-in-1",
     "categories": [
       "convertible"
     ],
     "accent": "#b9f66a",
-    "blurb": "Touchscreen, pen and convertible use. This reference configuration is adapted from the supplied guide.",
+    "blurb": "Touchscreen, pen and convertible use. Configured with 32GB LPDDR5X-8533, 512GB PCIe 4.0 NVMe SSD, Modern ARM laptop SoC (verify app compatibility) and Integrated GPU with media engine. Backed by HASHTAG 1-year limited warranty and local service in Hyderabad & Visakhapatnam.",
     "features": [
       "Battery · 65Wh, 9–12h mixed use",
       "Charging · 90W USB-C PD",
@@ -4399,6 +4597,8 @@ export const PRODUCTS = [
       "cooling": "Single quiet fan, dual heat pipes",
       "body": "Magnesium-aluminium, reinforced convertible hinge, 1.2–1.5kg",
       "notes": "Active pen support, durable 360° hinge, palm rejection and replaceable pen tips."
-    }
+    },
+    "imageUrl": "/laptops/convertible.jpg",
+    "imageAlt": "hashTAG Flex 360 ARM · 100 — Premium 2-in-1 / touchscreen laptop"
   }
 ];
