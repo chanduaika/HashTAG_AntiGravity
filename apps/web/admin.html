@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0e12">
+  <title>HASHTAG Admin</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body data-page="admin">
+  <div class="demo-ribbon"><span class="pulse"></span> HASHTAG · PRIVATE ADMIN CONSOLE</div>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">#</span><span>Hash<span class="brand-tag">TAG</span></span></a>
+    <span class="eyebrow" style="margin:0">HASHTAG / ADMIN</span>
+    <nav class="admin-header-links"><a href="/">Customer site ↗</a></nav>
+  </header>
+  <main class="container flow-main">
+    <section class="flow-header">
+      <div class="breadcrumb"><a href="/">Home</a><span>/</span><span>Admin</span></div>
+      <p class="eyebrow">OWNER WORKSPACE</p>
+      <h1>Operations <em>console.</em></h1>
+      <p>Manage technician access and monitor HASHTAG service operations.</p>
+    </section>
+    <div id="admin-content">
+      <section class="admin-login flow-panel">
+        <p class="eyebrow">OWNER CONSOLE</p><h2>Admin sign in.</h2>
+        <p class="summary-note">Use your authorized HASHTAG account. Admin access is checked against the secure database role.</p>
+        <form id="admin-login-form"><div class="field"><label>Email address</label><input name="email" type="email" autocomplete="username" required></div><div class="field"><label>Password</label><input name="password" type="password" autocomplete="current-password" required></div><p class="form-message" id="admin-login-message" role="alert"></p><button class="button button-primary flow-submit" type="submit">Sign in to admin ↗</button></form>
+        <button class="text-link admin-forgot-link" type="button" id="admin-forgot-password">Forgot password?</button>
+        <p class="summary-note">Technician and customer accounts do not have admin access.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 HASHTAG · Internal admin tool</span><span>Authorized accounts only</span></div></footer>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

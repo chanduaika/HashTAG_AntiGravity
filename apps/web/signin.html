@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0e12"><title>Sign in — HASHTAG</title>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/hashtag-icon.svg" type="image/svg+xml"></head>
+<body data-page="signin">
+  <div class="demo-ribbon"><span class="pulse"></span> HASHTAG ACCOUNT · Website + Android</div>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">#</span><span>Hash<span class="brand-tag">TAG</span></span></a>
+    <nav class="main-nav"><a href="/catalog.html?category=student">Students</a><a href="/catalog.html?category=professional">Professionals</a><a href="/catalog.html?category=programming">Programming</a><a href="/catalog.html?category=gaming">Gaming</a><a href="/repair.html">Repair & care</a></nav>
+    <div class="header-actions"><a class="icon-link" href="/signin.html">Sign in ↗</a><a class="auth-signup" href="/signup.html">Create account</a><a class="bag-link" href="/checkout.html">Bag <span id="bag-count" class="count-pill">0</span></a><button class="menu-toggle" aria-label="Open menu">☰</button></div>
+  </header>
+  <main class="container flow-main">
+    <section class="flow-header"><div class="breadcrumb"><a href="/">Home</a><span>/</span><span>Sign in</span></div><p class="eyebrow">Welcome back</p><h1>Your HASHTAG,<br><em>right where you left it.</em></h1><p>Sign in with your email address and password. No OTP is needed for a normal sign-in.</p></section>
+    <div class="flow-grid">
+      <section class="flow-panel auth-form"><h2>Sign in</h2><div class="demo-callout" id="auth-config-message" role="status" aria-live="polite">Connecting account services…</div>
+        <form id="signin-form"><div class="field"><label for="signin-email">Email address</label><input id="signin-email" type="email" autocomplete="username" placeholder="you@example.com" required></div><div class="field"><label for="signin-password">Password</label><input id="signin-password" type="password" autocomplete="current-password" required></div><button class="button button-primary flow-submit" type="submit">Sign in <span>↗</span></button></form>
+        <p id="auth-message" class="auth-message" role="status" aria-live="polite"></p><p class="auth-switch"><a href="/reset-password.html">Forgot password?</a> · New to HASHTAG? <a href="/signup.html">Create account</a> · <a href="/support.html">Need help?</a></p>
+      </section>
+      <aside class="flow-panel"><h2>Your account brings it together</h2><div class="dashboard-card"><h3>Email and password</h3><p>Sign in with the credentials you used when you created your account.</p></div><div class="dashboard-card"><h3>Orders & wishlist</h3><p>Website and Android use the same account for your purchases and saved laptops.</p></div><div class="dashboard-card"><h3>Repair & warranty</h3><p>Raise requests, approve estimates and follow service for your laptop.</p></div></aside>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 HASHTAG</span><span>English · India</span></div></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/app.js"></script><script type="module" src="/auth.js"></script>
+</body>
+</html>

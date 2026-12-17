@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0e12"><title>Create account — HASHTAG</title>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/hashtag-icon.svg" type="image/svg+xml"></head>
+<body data-page="signup">
+  <div class="demo-ribbon"><span class="pulse"></span> HASHTAG ACCOUNT · Email and password</div>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">#</span><span>Hash<span class="brand-tag">TAG</span></span></a>
+    <nav class="main-nav"><a href="/catalog.html?category=student">Students</a><a href="/catalog.html?category=professional">Professionals</a><a href="/catalog.html?category=programming">Programming</a><a href="/catalog.html?category=gaming">Gaming</a><a href="/repair.html">Repair & care</a></nav>
+    <div class="header-actions"><a class="icon-link" href="/signin.html">Sign in ↗</a><a class="auth-signup" href="/signup.html">Create account</a><a class="bag-link" href="/checkout.html">Bag <span id="bag-count" class="count-pill">0</span></a><button class="menu-toggle" aria-label="Open menu">☰</button></div>
+  </header>
+  <main class="container flow-main">
+    <section class="flow-header"><div class="breadcrumb"><a href="/">Home</a><span>/</span><span>Create account</span></div><p class="eyebrow">One shared web + Android account</p><h1>Start with <em>one account.</em></h1><p>Create an account with your email and password. Add a phone number so our team can contact you about orders and support.</p></section>
+    <div class="flow-grid">
+      <section class="flow-panel auth-form">
+        <div class="demo-callout" id="auth-config-message" role="status" aria-live="polite">Connecting account services…</div>
+        <form id="signup-form">
+          <h2>Create your account</h2>
+          <div class="field"><label for="signup-name">Your name</label><input id="signup-name" type="text" autocomplete="name" maxlength="120" placeholder="Name shown on your account" required></div>
+          <div class="field"><label for="signup-email">Email address</label><input id="signup-email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+          <div class="field"><label for="signup-phone">Phone number for contact</label><input id="signup-phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+91 9XXXXXXXXX" required><div class="field-help">Use your Indian number, including +91. We’ll use it to contact you about orders and support. It won’t be verified or used to sign in.</div></div>
+          <div class="field"><label for="signup-password">Create password</label><input id="signup-password" type="password" autocomplete="new-password" minlength="10" required></div>
+          <div class="field"><label for="signup-password-confirm">Confirm password</label><input id="signup-password-confirm" type="password" autocomplete="new-password" minlength="10" required></div>
+          <div class="field-help">Use at least 10 characters. Supabase Auth securely stores your password; the website never saves it in browser demo storage.</div>
+          <button class="button button-primary flow-submit" type="submit">Create account <span>↗</span></button>
+        </form>
+        <div id="auth-message" class="auth-message" role="status" aria-live="polite"></div>
+        <p class="auth-switch">Already have an account? <a href="/signin.html">Sign in</a></p>
+      </section>
+      <aside class="flow-panel"><h2>One login, across HASHTAG</h2><div class="dashboard-card"><h3>Email and password</h3><p>Use the same credentials on the website and Android app.</p></div><div class="dashboard-card"><h3>Phone for contact</h3><p>Your phone number is stored with your customer profile for order and support calls. It is not a login method.</p></div><div class="dashboard-card"><h3>Orders & support</h3><p>Your account is where your orders, saved laptops and repair requests will come together.</p></div></aside>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 HASHTAG</span><span>English · India</span></div></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/app.js"></script><script type="module" src="/auth.js"></script>
+</body>
+</html>

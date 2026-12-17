@@ -18,7 +18,11 @@ This repository is the planning and implementation home for the HASHTAG ecommerc
 
 The planned system includes customer registration with email and phone verification, password login, product browsing, ready-made configurations, checkout, order tracking, repair requests, estimates and approvals, warranty information, and an administrative dashboard for staff.
 
-Checkout and account verification should use test-mode behavior during development. Live payments and real email/SMS verification require the business accounts and providers to be configured. The customer-facing payment plan is 20% UPI advance and the remaining 80% at delivery by UPI or cash.
+Checkout remains a non-payment preview. Website signup/sign-in is wired to Supabase Auth but stays disabled until a dedicated HASHTAG project and email/SMS delivery providers are configured. No account details are submitted while the project keys are missing. The customer-facing payment plan is 20% UPI advance and the remaining 80% at delivery by UPI or cash.
+
+## Local website and account setup
+
+The website is in [`apps/web`](./apps/web). Follow [AUTH_SETUP.md](./apps/web/AUTH_SETUP.md) to connect a dedicated Supabase project, configure email and phone verification, and run the local preview. The flow verifies email and phone on one Auth user before password setup; later sign-in accepts either verified contact plus the password.
 
 ## Planning document
 
